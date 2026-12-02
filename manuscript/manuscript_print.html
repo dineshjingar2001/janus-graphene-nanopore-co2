@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Breaking the Moisture-Permeance Trade-Off in Nanoporous Graphene</title>
+<style>
+  @page {
+    size: A4;
+    margin: 18mm 18mm 18mm 18mm;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 10.5pt;
+    line-height: 1.48;
+    color: #111827;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+  }
+  .header-banner {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8.5pt;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #059669;
+    border-bottom: 2px solid #059669;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17.5pt;
+    line-height: 1.22;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px 0;
+  }
+  .authors {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10pt;
+    color: #334155;
+    margin-bottom: 14px;
+  }
+  .abstract-box {
+    background: #f8fafc;
+    border-left: 3.5px solid #0f172a;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    font-size: 9.8pt;
+    line-height: 1.44;
+    text-align: justify;
+  }
+  .abstract-box strong.title {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 9.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    display: block;
+    margin-bottom: 4px;
+  }
+  h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12.5pt;
+    font-weight: 700;
+    color: #0f172a;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 3px;
+    margin: 18px 0 8px 0;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10.8pt;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 13px 0 5px 0;
+    page-break-after: avoid;
+  }
+  p {
+    margin: 0 0 9px 0;
+    text-align: justify;
+  }
+  .fig-block {
+    margin: 14px 0;
+    padding: 8px 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    background: #ffffff;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  .fig-caption {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8.8pt;
+    line-height: 1.38;
+    color: #334155;
+    margin-top: 6px;
+    text-align: justify;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8.8pt;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  caption {
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 5px;
+    font-size: 9.2pt;
+    color: #0f172a;
+  }
+  th {
+    border-top: 1.8px solid #0f172a;
+    border-bottom: 1.2px solid #334155;
+    padding: 5px 6px;
+    text-align: center;
+    background: #f8fafc;
+    font-weight: 700;
+  }
+  th:first-child, td:first-child { text-align: left; }
+  td {
+    padding: 5px 6px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: center;
+  }
+  tr:last-child td {
+    border-bottom: 1.8px solid #0f172a;
+  }
+  .highlight-row td {
+    background: #ecfdf5;
+    font-weight: 700;
+    color: #065f46;
+  }
+  .eq {
+    font-family: 'Cambria Math', Georgia, serif;
+    text-align: center;
+    margin: 10px 0;
+    font-size: 10.5pt;
+    font-style: italic;
+  }
+  ol.refs {
+    font-size: 8.8pt;
+    line-height: 1.36;
+    padding-left: 18px;
+    margin-top: 6px;
+  }
+  ol.refs li {
+    margin-bottom: 3.5px;
+  }
+  .note-box {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8.5pt;
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    padding: 8px 10px;
+    border-radius: 5px;
+    margin-top: 12px;
+    color: #78350f;
+  }
+</style>
+</head>
+<body>
+
+<div class="header-banner">Computational Article Preprint &middot; Statistical Mechanics &amp; Nanoporous 2D Membranes</div>
+
+<h1>Breaking the Moisture&ndash;Permeance Trade-Off in Nanoporous Graphene via Alternating Oxygen&ndash;Nitrogen Janus Rim Gating</h1>
+
+<div class="authors">
+  <strong>Dinesh Kumar</strong><sup>1,*</sup><br/>
+  <span><sup>1</sup>Department of Chemical Engineering, Indian Institute of Science (IISc), Bengaluru 560012, India</span><br/>
+  <span style="font-size:9.2pt;color:#047857;"><sup>*</sup>Corresponding author: <a href="mailto:kdinesh@iisc.ac.in" style="color:#047857;text-decoration:none;">kdinesh@iisc.ac.in</a> &middot; ORCID: <a href="https://orcid.org/0000-0003-0820-9100" style="color:#047857;text-decoration:none;">0000-0003-0820-9100</a></span>
+</div>
+
+<div class="abstract-box">
+  <strong class="title">Abstract</strong>
+  Atomically thin, nanoporous single-layer graphene membranes promise transformative energy reductions for post-combustion CO<sub>2</sub>/N<sub>2</sub> capture. Recent work revealed that exocyclic semiquinone (C=O) pore rims dynamically flex out of plane to gate CO<sub>2</sub> selectively in dry gas, while endocyclic pyridinic-nitrogen (C&ndash;N=C) rims achieve high CO<sub>2</sub> affinity. However, industrial flue gas contains 3&ndash;15 mol% water vapor, whose atomic-scale impact on dynamically gated sub-3.6 &Aring; graphene pores remains unknown. Here, using coupled orientation-resolved Boltzmann free-energy integration, DFT-parameterized charge equilibration (QEq), Langevin rim dynamics, and transition-state theory across ternary CO<sub>2</sub>/N<sub>2</sub>/H<sub>2</sub>O feeds (300&ndash;375 K), we uncover a pronounced <em>moisture&ndash;flexibility trade-off</em>: adjacent C=O flaps chelate H<sub>2</sub>O strongly (&minus;59.3 to &minus;62.3 kJ mol<sup>&minus;1</sup>), pinning 59&ndash;84% of pores shut at 27 &deg;C before thermally unpinning above 70 &deg;C, whereas stiff in-plane pyridinic-N rings resist moisture (99.8% unpinned) at the expense of 4&times; lower CO<sub>2</sub> flux. We resolve this trade-off via an <strong>alternating co-doped O&ndash;N&ndash;O&ndash;N&ndash;O&ndash;N Janus pore</strong> that disrupts dual-carbonyl water clamping (88.2% unpinned at 27 &deg;C) while retaining three flexible C=O hinges&mdash;simultaneously surpassing both pure chemistries in wet CO<sub>2</sub> permeance (29,487 GPU) and CO<sub>2</sub>/N<sub>2</sub> selectivity (1,735).
+</div>
+
+<h2>1. Introduction</h2>
+<p>
+  Capturing carbon dioxide (CO<sub>2</sub>) from stationary industrial point sources&mdash;including power plants, cement kilns, and steel mills&mdash;is indispensable for deep decarbonization<sup>1,2</sup>. Because post-combustion flue gas exits near atmospheric pressure (1 bar) at 45&ndash;90 &deg;C with dilute CO<sub>2</sub> partial pressures (4&ndash;20 mol% CO<sub>2</sub>, 70&ndash;80 mol% N<sub>2</sub>, and 5&ndash;15 mol% H<sub>2</sub>O), pressure-driven membrane separation is economically competitive against thermal amine scrubbing ($60&ndash;100 ton<sup>&minus;1</sup>) only when membranes exceed 1,000&ndash;3,000 GPU CO<sub>2</sub> permeance with CO<sub>2</sub>/N<sub>2</sub> selectivity above 20&ndash;50, driving capture costs down to $25&ndash;50 ton<sup>&minus;1</sup> CO<sub>2</sub><sup>3,4</sup>.
+</p>
+<p>
+  While stacked two-dimensional graphene oxide (GO) laminates<sup>5&ndash;9</sup> and mixed-matrix membranes<sup>10</sup> rely on tortuous interlayer galleries sensitive to hydration swelling, nanoporous single-layer graphene (PG) reduces barrier thickness to a single carbon atom (0.34 nm), offering the ultimate physical limit of permeance<sup>11&ndash;14</sup>. Crack-free nanoporous-carbon-assisted transfer<sup>13</sup>, selective polymer defect masking<sup>14</sup>, 50 cm<sup>2</sup> cross-flow module engineering<sup>15</sup>, and room-temperature micro-channel ozone (O<sub>3</sub>) etching<sup>16</sup> have lifted experimental single-sheet CO<sub>2</sub> permeances to 1,000&ndash;10,420 GPU<sup>4,15,16</sup>. Two rim chemistries dominate scalable synthesis: (i) <strong>semiquinone-oxygen (C=O)</strong> rims formed directly during O<sub>3</sub> vacancy etching<sup>15&ndash;17</sup>, and (ii) <strong>pyridinic-nitrogen (C&ndash;N=C)</strong> rims formed via room-temperature NH<sub>3</sub> exposure on O<sub>3</sub>-etched graphene<sup>4</sup>.
+</p>
+<p>
+  Recently, Bondaz et al.<sup>17</sup> overturned classic rigid-sieve models<sup>11,18&ndash;20</sup> by demonstrating that exocyclic C=O groups undergo large out-of-plane dynamic fluctuations that unlock CO<sub>2</sub> permeation across nominally impermeable pores while suppressing effusive N<sub>2</sub> leakage&mdash;yet modeled exclusively dry gas. Conversely, prior MD studies of water on porous graphene (Gu et al.<sup>21</sup>) examined only wide (10&ndash;30 &Aring;), rigid pores. Here we bridge this gap across ternary wet flue gas (CO<sub>2</sub>/N<sub>2</sub>/H<sub>2</sub>O, 300&ndash;375 K) for pure semiquinone-O (<code>O6</code>), pure pyridinic-N (<code>N6</code>), and an alternating co-doped <code>O&ndash;N&ndash;O&ndash;N&ndash;O&ndash;N</code> Janus rim (<strong>Fig. 1</strong>).
+</p>
+
+<div class="fig-block">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" style="width:100%;height:auto;" style="background:#ffffff;font-family:Arial, Helvetica, sans-serif;">
+<text x="410" y="24" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Figure 1 | Atomic Rim Architectures and Water-Chelation Geometries of Single-Layer Graphene Nanopores</text>
+<text x="30" y="52" font-size="14" font-weight="bold" fill="#111827">a</text>
+<text x="145" y="52" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#d97706">Pure Semiquinone-O (O6)</text>
+<polygon points="235.0,158.0 222.9,203.0 190.0,235.9 145.0,248.0 100.0,235.9 67.1,203.0 55.0,158.0 67.1,113.0 100.0,80.1 145.0,68.0 190.0,80.1 222.9,113.0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="145" cy="158" r="72" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="145" cy="158" r="31" fill="#eff6ff" fill-opacity="0.45" stroke="#9ca3af" stroke-dasharray="4,3" stroke-width="1.2"/>
+<line x1="217.0" y1="158.0" x2="190.0" y2="158.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="190.0" cy="158.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="190.0" y="161.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="217.0" cy="158.0" r="5" fill="#4b5563"/>
+<line x1="181.0" y1="220.4" x2="167.5" y2="197.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="167.5" cy="197.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="167.5" y="200.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="181.0" cy="220.4" r="5" fill="#4b5563"/>
+<line x1="109.0" y1="220.4" x2="122.5" y2="197.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="122.5" cy="197.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="122.5" y="200.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="109.0" cy="220.4" r="5" fill="#4b5563"/>
+<line x1="73.0" y1="158.0" x2="100.0" y2="158.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="100.0" cy="158.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="100.0" y="161.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="73.0" cy="158.0" r="5" fill="#4b5563"/>
+<line x1="109.0" y1="95.6" x2="122.5" y2="119.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="122.5" cy="119.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="122.5" y="122.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="109.0" cy="95.6" r="5" fill="#4b5563"/>
+<line x1="181.0" y1="95.6" x2="167.5" y2="119.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="167.5" cy="119.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="167.5" y="122.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="181.0" cy="95.6" r="5" fill="#4b5563"/>
+<line x1="183.0" y1="180.0" x2="190.0" y2="158.0" stroke="#0891b2" stroke-dasharray="3,2" stroke-width="2"/>
+<line x1="183.0" y1="180.0" x2="167.5" y2="197.0" stroke="#0891b2" stroke-dasharray="3,2" stroke-width="2"/>
+<circle cx="183.0" cy="180.0" r="8.5" fill="#06b6d4" stroke="#155e75" stroke-width="1.2"/>
+<text x="183.0" y="183.5" font-size="9" font-weight="bold" text-anchor="middle" fill="#ffffff">W</text>
+<text x="145" y="274" font-size="11" font-weight="bold" text-anchor="middle" fill="#374151">Strong H2O clamp (-59.3 kJ/mol)</text>
+<text x="295" y="52" font-size="14" font-weight="bold" fill="#111827">b</text>
+<text x="410" y="52" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#2563eb">Pure Pyridinic-N (N6)</text>
+<polygon points="500.0,158.0 487.9,203.0 455.0,235.9 410.0,248.0 365.0,235.9 332.1,203.0 320.0,158.0 332.1,113.0 365.0,80.1 410.0,68.0 455.0,80.1 487.9,113.0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="410" cy="158" r="72" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="410" cy="158" r="31" fill="#eff6ff" fill-opacity="0.45" stroke="#9ca3af" stroke-dasharray="4,3" stroke-width="1.2"/>
+<circle cx="477.0" cy="158.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="477.0" y="161.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<circle cx="443.5" cy="216.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="443.5" y="219.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<circle cx="376.5" cy="216.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="376.5" y="219.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<circle cx="343.0" cy="158.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="343.0" y="161.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<circle cx="376.5" cy="100.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="376.5" y="103.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<circle cx="443.5" cy="100.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="443.5" y="103.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<text x="410" y="274" font-size="11" font-weight="bold" text-anchor="middle" fill="#374151">Flush ring, H2O immune (-42.9 kJ/mol)</text>
+<text x="560" y="52" font-size="14" font-weight="bold" fill="#111827">c</text>
+<text x="675" y="52" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#059669">Co-Doped Janus (O–N–O–N–O–N)</text>
+<polygon points="765.0,158.0 752.9,203.0 720.0,235.9 675.0,248.0 630.0,235.9 597.1,203.0 585.0,158.0 597.1,113.0 630.0,80.1 675.0,68.0 720.0,80.1 752.9,113.0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="675" cy="158" r="72" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="675" cy="158" r="31" fill="#eff6ff" fill-opacity="0.45" stroke="#9ca3af" stroke-dasharray="4,3" stroke-width="1.2"/>
+<line x1="747.0" y1="158.0" x2="720.0" y2="158.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="720.0" cy="158.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="720.0" y="161.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="747.0" cy="158.0" r="5" fill="#4b5563"/>
+<circle cx="708.5" cy="216.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="708.5" y="219.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<line x1="639.0" y1="220.4" x2="652.5" y2="197.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="652.5" cy="197.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="652.5" y="200.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="639.0" cy="220.4" r="5" fill="#4b5563"/>
+<circle cx="608.0" cy="158.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="608.0" y="161.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<line x1="639.0" y1="95.6" x2="652.5" y2="119.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="652.5" cy="119.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="652.5" y="122.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="639.0" cy="95.6" r="5" fill="#4b5563"/>
+<circle cx="708.5" cy="100.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="708.5" y="103.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<text x="675" y="274" font-size="11" font-weight="bold" text-anchor="middle" fill="#374151">Broken clamp + dynamic hinges (-53.5 kJ/mol)</text>
+</svg>
+
+  <div class="fig-caption">
+    <strong>Fig. 1 | Atomic pore-rim architectures and H<sub>2</sub>O chelation modes.</strong> <strong>a</strong>, Pure semiquinone-O (<code>O6</code>) rim where two adjacent protruding exocyclic C=O flaps (<em>L</em> = 1.23 &Aring;) clamp a bridging H<sub>2</sub>O molecule (&minus;59.3 kJ mol<sup>&minus;1</sup> at PLD<sub>0</sub> = 3.05 &Aring;). <strong>b</strong>, Pure endocyclic pyridinic-N (<code>N6</code>) rim where nitrogen atoms sit flush inside the stiff aromatic ring (&minus;42.9 kJ mol<sup>&minus;1</sup>). <strong>c</strong>, Proposed alternating co-doped <code>O&ndash;N&ndash;O&ndash;N&ndash;O&ndash;N</code> Janus rim breaking up adjacent C=O water clamps while preserving three flexible C=O hinges.
+  </div>
+</div>
+
+<h2>2. Results</h2>
+
+<h3>2.1 Dry Dynamic Gating and Electrostatic&ndash;Steric Barrier Decomposition</h3>
+<p>
+  Evaluating 1D orientation-and-rim-integrated Potentials of Mean Force <em>W</em>(<em>z</em>) across PLD<sub>0</sub> = 2.65&ndash;3.40 &Aring; at 300 K reproduces the core dynamic gating physics of oxidized graphene<sup>17</sup> (<strong>Fig. 2a</strong>). At PLD<sub>0</sub> = 2.65 &Aring; (&lt; 3.30 &Aring; kinetic diameter of CO<sub>2</sub>), a planar rigid rim imposes a 38.10 kJ mol<sup>&minus;1</sup> barrier on CO<sub>2</sub> (0.01 GPU, impermeable). Allowing out-of-plane C=O wagging (<em>K</em><sub>tilt</sub> = 20.0 kJ mol<sup>&minus;1</sup> rad<sup>&minus;2</sup>) slashes &Delta;<em>W</em><sub>CO2</sub> to 13.40 kJ mol<sup>&minus;1</sup> (284.4 GPU) while keeping N<sub>2</sub> blocked at 41.92 kJ mol<sup>&minus;1</sup>.
+</p>
+<p>
+  Sequential energy decomposition at PLD<sub>0</sub> = 2.80 &Aring; (<strong>Fig. 2b</strong>) isolates three synergistic effects: (1) pure Lennard-Jones sterics block both gases (+29.72 kJ mol<sup>&minus;1</sup> for CO<sub>2</sub>; +62.52 kJ mol<sup>&minus;1</sup> for N<sub>2</sub>); (2) activating quadrupole electrostatics aligns O<sup>&minus;0.35</sup>=C<sup>+0.70</sup>=O<sup>&minus;0.35</sup> axially inside the negative C=O<sup>&minus;0.46</sup> ring, stabilizing <em>z</em> = 0 by &minus;49.9 kJ mol<sup>&minus;1</sup> (down to &minus;33.61 kJ mol<sup>&minus;1</sup>) while tumbling N<sub>2</sub> remains at +44.93 kJ mol<sup>&minus;1</sup>; and (3) cooperative C=O flexing collapses CO<sub>2</sub>'s entry shoulder from 21.82 to 0.63 kJ mol<sup>&minus;1</sup> while N<sub>2</sub> faces 21.74 kJ mol<sup>&minus;1</sup>.
+</p>
+
+<div class="fig-block">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" style="width:100%;height:auto;" style="background:#ffffff;font-family:Arial, Helvetica, sans-serif;">
+<text x="26" y="32" font-size="15" font-weight="bold" fill="#111827">a</text>
+<text x="222.0" y="32" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Rigid vs. Dynamic Gate (PLD0 = 2.65 Å)</text>
+<line x1="64" y1="263.0" x2="380" y2="263.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="267.0" font-size="11" text-anchor="end" fill="#374151">-40</text>
+<line x1="64" y1="227.2" x2="380" y2="227.2" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="231.2" font-size="11" text-anchor="end" fill="#374151">-20</text>
+<line x1="64" y1="191.3" x2="380" y2="191.3" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="195.3" font-size="11" text-anchor="end" fill="#374151">0</text>
+<line x1="64" y1="155.5" x2="380" y2="155.5" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="159.5" font-size="11" text-anchor="end" fill="#374151">20</text>
+<line x1="64" y1="119.7" x2="380" y2="119.7" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="123.7" font-size="11" text-anchor="end" fill="#374151">40</text>
+<line x1="64" y1="83.8" x2="380" y2="83.8" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="87.8" font-size="11" text-anchor="end" fill="#374151">60</text>
+<line x1="64" y1="48.0" x2="380" y2="48.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="52.0" font-size="11" text-anchor="end" fill="#374151">80</text>
+<line x1="64.0" y1="48" x2="64.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="64.0" y1="263" x2="64.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="64.0" y="280" font-size="11" text-anchor="middle" fill="#374151">-5</text>
+<line x1="143.0" y1="48" x2="143.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="143.0" y1="263" x2="143.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="143.0" y="280" font-size="11" text-anchor="middle" fill="#374151">-2.5</text>
+<line x1="222.0" y1="48" x2="222.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="222.0" y1="263" x2="222.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="222.0" y="280" font-size="11" text-anchor="middle" fill="#374151">0</text>
+<line x1="301.0" y1="48" x2="301.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="301.0" y1="263" x2="301.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="301.0" y="280" font-size="11" text-anchor="middle" fill="#374151">+2.5</text>
+<line x1="380.0" y1="48" x2="380.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="380.0" y1="263" x2="380.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="380.0" y="280" font-size="11" text-anchor="middle" fill="#374151">+5</text>
+<rect x="64" y="48" width="316" height="215" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="222.0" y="299" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Axial Coordinate z (Å)</text>
+<text x="24" y="155.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" transform="rotate(-90 24 155.5)">Free Energy W(z) (kJ/mol)</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5,4" points="64.0,191.3 71.9,192.8 79.8,194.6 87.7,196.7 95.6,199.3 103.5,202.4 111.4,205.9 119.3,209.8 127.2,213.5 135.1,215.6 143.0,212.9 150.9,196.5 158.8,143.7 166.7,127.0 174.6,123.1 182.5,129.3 190.4,148.0 198.3,175.7 206.2,204.8 214.1,226.3 222.0,234.2 229.9,226.3 237.8,204.8 245.7,175.7 253.6,148.0 261.5,129.3 269.4,123.1 277.3,127.0 285.2,143.7 293.1,196.5 301.0,212.9 308.9,215.6 316.8,213.5 324.7,209.8 332.6,205.9 340.5,202.4 348.4,199.3 356.3,196.7 364.2,194.6 372.1,192.8 380.0,191.3"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.6" points="64.0,191.3 71.9,192.8 79.8,194.5 87.7,196.7 95.6,199.2 103.5,202.2 111.4,205.6 119.3,209.3 127.2,212.7 135.1,215.0 143.0,215.1 150.9,212.0 158.8,203.2 166.7,180.2 174.6,167.3 182.5,177.6 190.4,191.5 198.3,207.3 206.2,222.3 214.1,232.8 222.0,236.7 229.9,235.9 237.8,232.7 245.7,224.1 253.6,214.6 261.5,202.4 269.4,188.8 277.3,187.4 285.2,206.4 293.1,213.9 301.0,216.4 308.9,215.5 316.8,212.7 324.7,209.1 332.6,205.5 340.5,202.1 348.4,199.1 356.3,196.5 364.2,194.4 372.1,192.7 380.0,191.2"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.3" points="64.0,191.3 71.9,192.0 79.8,192.8 87.7,193.8 95.6,195.0 103.5,196.4 111.4,198.1 119.3,199.9 127.2,201.7 135.1,203.0 143.0,203.1 150.9,200.9 158.8,195.5 166.7,186.1 174.6,171.3 182.5,154.6 190.4,139.5 198.3,127.2 206.2,119.7 214.1,116.6 222.0,116.2 229.9,119.6 237.8,129.0 245.7,140.5 253.6,150.7 261.5,160.3 269.4,174.7 277.3,187.9 285.2,196.7 293.1,201.7 301.0,203.4 308.9,203.1 316.8,201.7 324.7,199.8 332.6,198.0 340.5,196.3 348.4,194.9 356.3,193.7 364.2,192.7 372.1,191.9 380.0,191.3"/>
+<text x="74" y="66" font-size="10.5" font-weight="bold" fill="#2563eb">— Dyn CO2 (13.4 kJ)   -- Rigid CO2 (38.1 kJ)</text>
+<text x="74" y="81" font-size="10.5" font-weight="bold" fill="#dc2626">— Dyn N2 (41.9 kJ/mol)</text>
+<text x="430" y="32" font-size="15" font-weight="bold" fill="#111827">b</text>
+<text x="626.0" y="32" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">CO2 Barrier Decomposition (PLD0 = 2.80 Å)</text>
+<line x1="468" y1="263.0" x2="784" y2="263.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="267.0" font-size="11" text-anchor="end" fill="#374151">-40</text>
+<line x1="468" y1="209.2" x2="784" y2="209.2" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="213.2" font-size="11" text-anchor="end" fill="#374151">-20</text>
+<line x1="468" y1="155.5" x2="784" y2="155.5" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="159.5" font-size="11" text-anchor="end" fill="#374151">0</text>
+<line x1="468" y1="101.8" x2="784" y2="101.8" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="105.8" font-size="11" text-anchor="end" fill="#374151">20</text>
+<line x1="468" y1="48.0" x2="784" y2="48.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="52.0" font-size="11" text-anchor="end" fill="#374151">40</text>
+<line x1="468.0" y1="48" x2="468.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="468.0" y1="263" x2="468.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="468.0" y="280" font-size="11" text-anchor="middle" fill="#374151">-5</text>
+<line x1="547.0" y1="48" x2="547.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="547.0" y1="263" x2="547.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="547.0" y="280" font-size="11" text-anchor="middle" fill="#374151">-2.5</text>
+<line x1="626.0" y1="48" x2="626.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="626.0" y1="263" x2="626.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="626.0" y="280" font-size="11" text-anchor="middle" fill="#374151">0</text>
+<line x1="705.0" y1="48" x2="705.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="705.0" y1="263" x2="705.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="705.0" y="280" font-size="11" text-anchor="middle" fill="#374151">+2.5</text>
+<line x1="784.0" y1="48" x2="784.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="784.0" y1="263" x2="784.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="784.0" y="280" font-size="11" text-anchor="middle" fill="#374151">+5</text>
+<rect x="468" y="48" width="316" height="215" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="626.0" y="299" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Axial Coordinate z (Å)</text>
+<text x="428" y="155.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" transform="rotate(-90 428 155.5)">CO2 Free Energy W(z) (kJ/mol)</text>
+<polyline fill="none" stroke="#6b7280" stroke-width="2.0" stroke-dasharray="4,3" points="468.0,155.5 475.9,156.8 483.8,158.5 491.7,160.5 499.6,162.9 507.5,165.9 515.4,169.1 523.3,172.1 531.2,174.1 539.1,173.6 547.0,168.7 554.9,151.0 562.8,121.4 570.7,102.8 578.6,85.8 586.5,75.7 594.4,75.6 602.3,84.5 610.2,97.3 618.1,107.8 626.0,111.8 633.9,107.8 641.8,97.3 649.7,84.5 657.6,75.6 665.5,75.7 673.4,85.8 681.3,102.8 689.2,121.4 697.1,151.0 705.0,168.7 712.9,173.6 720.8,174.1 728.7,172.1 736.6,169.1 744.5,165.9 752.4,162.9 760.3,160.5 768.2,158.5 776.1,156.8 784.0,155.5"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2" points="468.0,155.5 475.9,157.5 483.8,160.0 491.7,163.1 499.6,166.7 507.5,171.0 515.4,175.9 523.3,181.2 531.2,186.3 539.1,189.5 547.0,186.8 554.9,167.8 562.8,108.5 570.7,96.9 578.6,100.5 586.5,114.9 594.4,141.6 602.3,176.5 610.2,211.3 618.1,236.6 626.0,245.8 633.9,236.6 641.8,211.3 649.7,176.5 657.6,141.6 665.5,114.9 673.4,100.5 681.3,96.9 689.2,108.5 697.1,167.8 705.0,186.8 712.9,189.5 720.8,186.3 728.7,181.2 736.6,175.9 744.5,171.0 752.4,166.7 760.3,163.1 768.2,160.0 776.1,157.5 784.0,155.5"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.7" points="468.0,155.5 475.9,157.5 483.8,160.0 491.7,163.0 499.6,166.5 507.5,170.7 515.4,175.4 523.3,180.3 531.2,185.0 539.1,188.4 547.0,189.7 554.9,188.0 562.8,182.3 570.7,166.4 578.6,153.8 586.5,171.5 594.4,193.6 602.3,215.7 610.2,232.0 618.1,240.0 626.0,241.8 633.9,239.9 641.8,238.6 649.7,228.2 657.6,207.7 665.5,183.3 673.4,161.8 681.3,161.5 689.2,178.3 697.1,188.0 705.0,190.6 712.9,188.7 720.8,184.7 728.7,179.8 736.6,174.8 744.5,170.1 752.4,166.0 760.3,162.5 768.2,159.6 776.1,157.2 784.0,155.2"/>
+<text x="478" y="66" font-size="10.5" font-weight="bold" fill="#6b7280">-- 1. Steric Only (+29.7 kJ)</text>
+<text x="478" y="80" font-size="10.5" font-weight="bold" fill="#d97706">— 2. + Quadrupole (+21.8 / -33.6 kJ)</text>
+<text x="478" y="94" font-size="10.5" font-weight="bold" fill="#059669">— 3. + Dynamic C=O (+0.63 kJ)</text>
+</svg>
+
+  <div class="fig-caption">
+    <strong>Fig. 2 | Dry-gas dynamic gating and 3-stage barrier decomposition at 300 K.</strong> <strong>a</strong>, Comparison of rigid (dashed) versus dynamic (solid) free-energy profiles <em>W</em>(<em>z</em>) for CO<sub>2</sub> and N<sub>2</sub> across a sub-3 &Aring; semiquinone pore (PLD<sub>0</sub> = 2.65 &Aring;). <strong>b</strong>, Stepwise isolation of steric repulsion, quadrupole&ndash;carbonyl attraction, and dynamic C=O out-of-plane flexing for CO<sub>2</sub> at PLD<sub>0</sub> = 2.80 &Aring;.
+  </div>
+</div>
+
+<h3>2.2 Humid H-Bond Gate Pinning and Stack-Temperature Unpinning</h3>
+<p>
+  In ternary wet flue gas (14.5 mol% CO<sub>2</sub>, 82.5 mol% N<sub>2</sub>, 3.0 mol% H<sub>2</sub>O at 1 bar, corresponding to 85% RH at 27 &deg;C), a single H-bonded H<sub>2</sub>O molecule tethers two adjacent C=O groups and narrows the aperture, raising &Delta;<em>W</em><sub>CO2</sub> at PLD<sub>0</sub> = 2.80 &Aring; from 1.19 to 34.40 kJ mol<sup>&minus;1</sup> even after accounting for thermal radial water recoil (<strong>Fig. 3a</strong>). Grand-canonical hydration equilibrium pins 83.9% of 2.80 &Aring; pores at 27 &deg;C, cutting ensemble CO<sub>2</sub> permeance to 6,100 GPU (16.1% of dry flux). However, heating the wet stream to realistic post-combustion stack temperatures (57&ndash;87 &deg;C) drives exothermic water desorption, recovering 67.7% (57 &deg;C), 85.0% (72 &deg;C, 47,474 GPU), and 93.4% (87 &deg;C, 52,202 GPU) of dry CO<sub>2</sub> flux while maintaining CO<sub>2</sub>/N<sub>2</sub> selectivity above 2,495 (<strong>Fig. 3b</strong>).
+</p>
+
+<div class="fig-block">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" style="width:100%;height:auto;" style="background:#ffffff;font-family:Arial, Helvetica, sans-serif;">
+<text x="26" y="32" font-size="15" font-weight="bold" fill="#111827">a</text>
+<text x="222.0" y="32" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">H-Bond Gate Pinning by H2O (2.80 Å)</text>
+<line x1="64" y1="263.0" x2="380" y2="263.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="267.0" font-size="11" text-anchor="end" fill="#374151">-40</text>
+<line x1="64" y1="215.2" x2="380" y2="215.2" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="219.2" font-size="11" text-anchor="end" fill="#374151">-20</text>
+<line x1="64" y1="167.4" x2="380" y2="167.4" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="171.4" font-size="11" text-anchor="end" fill="#374151">0</text>
+<line x1="64" y1="119.7" x2="380" y2="119.7" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="123.7" font-size="11" text-anchor="end" fill="#374151">20</text>
+<line x1="64" y1="71.9" x2="380" y2="71.9" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="75.9" font-size="11" text-anchor="end" fill="#374151">40</text>
+<line x1="64.0" y1="48" x2="64.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="64.0" y1="263" x2="64.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="64.0" y="280" font-size="11" text-anchor="middle" fill="#374151">-5</text>
+<line x1="143.0" y1="48" x2="143.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="143.0" y1="263" x2="143.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="143.0" y="280" font-size="11" text-anchor="middle" fill="#374151">-2.5</text>
+<line x1="222.0" y1="48" x2="222.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="222.0" y1="263" x2="222.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="222.0" y="280" font-size="11" text-anchor="middle" fill="#374151">0</text>
+<line x1="301.0" y1="48" x2="301.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="301.0" y1="263" x2="301.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="301.0" y="280" font-size="11" text-anchor="middle" fill="#374151">+2.5</text>
+<line x1="380.0" y1="48" x2="380.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="380.0" y1="263" x2="380.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="380.0" y="280" font-size="11" text-anchor="middle" fill="#374151">+5</text>
+<rect x="64" y="48" width="316" height="215" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="222.0" y="299" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Axial Coordinate z (Å)</text>
+<text x="24" y="155.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" transform="rotate(-90 24 155.5)">CO2 Free Energy W(z) (kJ/mol)</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="64.0,167.4 71.9,169.2 79.8,171.4 87.7,174.1 95.6,177.2 103.5,180.8 111.4,184.9 119.3,189.1 127.2,193.1 135.1,196.2 143.0,197.5 150.9,195.4 158.8,183.8 166.7,168.4 174.6,179.5 182.5,199.0 190.4,218.7 198.3,233.7 206.2,242.0 214.1,245.7 222.0,245.6 229.9,241.0 237.8,226.7 245.7,205.6 253.6,184.4 261.5,169.7 269.4,164.6 277.3,184.5 285.2,194.3 293.1,196.5 301.0,197.8 308.9,196.5 316.8,193.2 324.7,188.9 332.6,184.4 340.5,180.3 348.4,176.7 356.3,173.6 364.2,171.0 372.1,168.8 380.0,167.1"/>
+<polyline fill="none" stroke="#0891b2" stroke-width="2.4" stroke-dasharray="5,3" points="64.0,167.4 71.9,169.1 79.8,171.2 87.7,173.6 95.6,176.6 103.5,180.1 111.4,184.0 119.3,188.0 127.2,191.8 135.1,194.1 143.0,194.0 150.9,190.6 158.8,181.3 166.7,161.9 174.6,153.1 182.5,165.8 190.4,187.4 198.3,205.3 206.2,205.5 214.1,211.7 222.0,214.0 229.9,202.6 237.8,179.8 245.7,152.3 253.6,125.4 261.5,102.4 269.4,85.3 277.3,91.5 285.2,108.3 293.1,118.0 301.0,126.5 308.9,130.8 316.8,134.5 324.7,140.1 332.6,146.1 340.5,150.3 348.4,154.6 356.3,163.7 364.2,170.8 372.1,181.3 380.0,186.0"/>
+<text x="74" y="66" font-size="10.5" font-weight="bold" fill="#2563eb">— Dry (n_H2O = 0): dW = 1.2 kJ/mol</text>
+<text x="74" y="81" font-size="10.5" font-weight="bold" fill="#0891b2">-- Pinned (n_H2O = 1): dW = 34.4 kJ/mol</text>
+<text x="430" y="32" font-size="15" font-weight="bold" fill="#111827">b</text>
+<text x="626.0" y="32" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Thermal Unpinning Recovery (3% H2O)</text>
+<line x1="468" y1="263.0" x2="784" y2="263.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="267.0" font-size="11" text-anchor="end" fill="#374151">0%</text>
+<line x1="468" y1="209.2" x2="784" y2="209.2" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="213.2" font-size="11" text-anchor="end" fill="#374151">25%</text>
+<line x1="468" y1="155.5" x2="784" y2="155.5" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="159.5" font-size="11" text-anchor="end" fill="#374151">50%</text>
+<line x1="468" y1="101.8" x2="784" y2="101.8" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="105.8" font-size="11" text-anchor="end" fill="#374151">75%</text>
+<line x1="468" y1="48.0" x2="784" y2="48.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="52.0" font-size="11" text-anchor="end" fill="#374151">100%</text>
+<line x1="475.9" y1="48" x2="475.9" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="475.9" y1="263" x2="475.9" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="475.9" y="280" font-size="11" text-anchor="middle" fill="#374151">27</text>
+<line x1="535.1" y1="48" x2="535.1" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="535.1" y1="263" x2="535.1" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="535.1" y="280" font-size="11" text-anchor="middle" fill="#374151">42</text>
+<line x1="594.4" y1="48" x2="594.4" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="594.4" y1="263" x2="594.4" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="594.4" y="280" font-size="11" text-anchor="middle" fill="#374151">57</text>
+<line x1="653.6" y1="48" x2="653.6" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="653.6" y1="263" x2="653.6" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="653.6" y="280" font-size="11" text-anchor="middle" fill="#374151">72</text>
+<line x1="712.9" y1="48" x2="712.9" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="712.9" y1="263" x2="712.9" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="712.9" y="280" font-size="11" text-anchor="middle" fill="#374151">87</text>
+<line x1="772.2" y1="48" x2="772.2" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="772.2" y1="263" x2="772.2" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="772.2" y="280" font-size="11" text-anchor="middle" fill="#374151">102</text>
+<rect x="468" y="48" width="316" height="215" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="626.0" y="299" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Flue-Gas Temperature (°C)</text>
+<text x="428" y="155.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" transform="rotate(-90 428 155.5)">Dry CO2 Permeance Retained (%)</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="475.5,228.4 534.8,175.3 594.0,117.4 653.3,80.2 712.5,62.2 771.8,54.5"/>
+<text x="663" y="228" font-size="10.5" font-weight="bold" fill="#2563eb">— 2.80 Å C=O</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.5" points="475.5,156.4 534.8,100.9 594.0,70.6 653.3,57.5 712.5,52.1 771.8,49.9"/>
+<text x="663" y="212" font-size="10.5" font-weight="bold" fill="#d97706">— 3.15 Å C=O</text>
+<polyline fill="none" stroke="#059669" stroke-width="2.5" points="475.5,118.7 534.8,78.1 594.0,60.3 653.3,52.9 712.5,50.2 771.8,49.1"/>
+<text x="663" y="196" font-size="10.5" font-weight="bold" fill="#059669">— 3.40 Å C=O</text>
+</svg>
+
+  <div class="fig-caption">
+    <strong>Fig. 3 | Moisture-induced H-bond gate pinning and thermal recovery.</strong> <strong>a</strong>, Free-energy barrier elevation upon single-water H-bond bridging (<em>n</em><sub>H2O</sub> = 1) versus unpinned dry state (<em>n</em><sub>H2O</sub> = 0) at PLD<sub>0</sub> = 2.80 &Aring;. <strong>b</strong>, Van 't Hoff thermal unpinning curves across 27&ndash;102 &deg;C in 3.0 mol% H<sub>2</sub>O ternary flue gas for PLD<sub>0</sub> = 2.80, 3.15, and 3.40 &Aring;.
+  </div>
+</div>
+
+<h3>2.3 Synergistic Co-Doped O&ndash;N&ndash;O&ndash;N&ndash;O&ndash;N Janus Gate</h3>
+<p>
+  For ambient or cooled wet gas streams (20&ndash;35 &deg;C), comparing pure <code>O6</code> against pure <code>N6</code> at PLD<sub>0</sub> = 3.05 &Aring; reveals a stark trade-off (<strong>Table 1</strong>, <strong>Fig. 4</strong>): endocyclic <code>N6</code> binds H<sub>2</sub>O 16.5 kJ mol<sup>&minus;1</sup> more weakly (&minus;42.85 kJ mol<sup>&minus;1</sup>), remaining 99.8% unpinned at 27 &deg;C with high selectivity (1,125), yet its stiff aromatic ring (<em>K</em><sub>tilt</sub> = 85 kJ mol<sup>&minus;1</sup> rad<sup>&minus;2</sup>, &theta;<sub>rms</sub> = 8.1&deg;) caps wet CO<sub>2</sub> flux at 5,928 GPU. Conversely, pure <code>O6</code> loses 58.9% of its pores to H<sub>2</sub>O pinning at 27 &deg;C and leaks N<sub>2</sub> via wide symmetric splaying (&theta;<sub>rms</sub> = 13.7&deg;, selectivity 159.1).
+</p>
+<p>
+  Alternating exocyclic C=O and endocyclic pyridinic-N around the same rim (<code>O&ndash;N&ndash;O&ndash;N&ndash;O&ndash;N</code>) introduces a 0.51 &Aring; radial step between neighbors while QEq charge equilibration reveals +9.2% inductive charge concentration on the three carbonyl oxygens. This breaks the dual-carbonyl H<sub>2</sub>O clamp (<em>E</em><sub>bind</sub> = &minus;53.50 kJ mol<sup>&minus;1</sup>, lifting unpinned pores at 27 &deg;C to 88.2%) while preserving three flexible C=O hinges for CO<sub>2</sub> dilation and three stiff N anchors against N<sub>2</sub> splaying&mdash;simultaneously achieving the highest wet CO<sub>2</sub> flux (<strong>29,487 GPU</strong>) and highest CO<sub>2</sub>/N<sub>2</sub> selectivity (<strong>1,734.6</strong>) at 27 &deg;C.
+</p>
+
+<table>
+  <caption>Table 1 | Ternary wet flue-gas performance at 27.0 &deg;C (PLD<sub>0</sub> = 3.05 &Aring;, 14.5% CO<sub>2</sub> / 82.5% N<sub>2</sub> / 3.0% H<sub>2</sub>O, 1 bar).</caption>
+  <thead>
+    <tr>
+      <th>Pore Rim Architecture</th>
+      <th>QEq Rim Charge (<em>e</em>)</th>
+      <th><em>E</em><sub>bind</sub>(H<sub>2</sub>O) (kJ mol<sup>&minus;1</sup>)</th>
+      <th>Unpinned (27 &deg;C)</th>
+      <th>&theta;<sub>rms</sub></th>
+      <th>Wet CO<sub>2</sub> Flux (GPU)*</th>
+      <th>Wet CO<sub>2</sub>/N<sub>2</sub> Sel.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Pure Semiquinone-O (<code>O6</code>)</td>
+      <td><em>q</em><sub>O</sub> = &minus;0.205</td>
+      <td>&minus;59.32</td>
+      <td>41.1%</td>
+      <td>13.7&deg;</td>
+      <td>24,113 (55,000)</td>
+      <td>159.1</td>
+    </tr>
+    <tr>
+      <td>Pure Pyridinic-N (<code>N6</code>)</td>
+      <td><em>q</em><sub>N</sub> = &minus;0.151</td>
+      <td>&minus;42.85</td>
+      <td>99.8%</td>
+      <td>8.1&deg;</td>
+      <td>5,928 (14,002)</td>
+      <td>1,125.0</td>
+    </tr>
+    <tr class="highlight-row">
+      <td>Co-Doped Janus (<code>O&ndash;N&ndash;O&ndash;N&ndash;O&ndash;N</code>)</td>
+      <td><em>q</em><sub>O</sub> = &minus;0.224, <em>q</em><sub>N</sub> = &minus;0.148</td>
+      <td>&minus;53.50</td>
+      <td>88.2%</td>
+      <td>8.8&deg;</td>
+      <td>29,487 (67,906)</td>
+      <td>1,734.6</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="fig-block">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" style="width:100%;height:auto;" style="background:#ffffff;font-family:Arial, Helvetica, sans-serif;">
+<text x="30" y="32" font-size="15" font-weight="bold" fill="#111827">a</text>
+<text x="224.0" y="32" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">3-Chemistry Wet CO2 Flux (3.05 Å, 3% H2O)</text>
+<line x1="68" y1="263.0" x2="380" y2="263.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="61" y="267.0" font-size="11" text-anchor="end" fill="#374151">0</text>
+<line x1="68" y1="209.2" x2="380" y2="209.2" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="61" y="213.2" font-size="11" text-anchor="end" fill="#374151">15k</text>
+<line x1="68" y1="155.5" x2="380" y2="155.5" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="61" y="159.5" font-size="11" text-anchor="end" fill="#374151">30k</text>
+<line x1="68" y1="101.8" x2="380" y2="101.8" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="61" y="105.8" font-size="11" text-anchor="end" fill="#374151">45k</text>
+<line x1="68" y1="48.0" x2="380" y2="48.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="61" y="52.0" font-size="11" text-anchor="end" fill="#374151">60k</text>
+<line x1="75.8" y1="48" x2="75.8" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="75.8" y1="263" x2="75.8" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="75.8" y="280" font-size="11" text-anchor="middle" fill="#374151">27</text>
+<line x1="134.3" y1="48" x2="134.3" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="134.3" y1="263" x2="134.3" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="134.3" y="280" font-size="11" text-anchor="middle" fill="#374151">42</text>
+<line x1="192.8" y1="48" x2="192.8" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="192.8" y1="263" x2="192.8" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="192.8" y="280" font-size="11" text-anchor="middle" fill="#374151">57</text>
+<line x1="251.3" y1="48" x2="251.3" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="251.3" y1="263" x2="251.3" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="251.3" y="280" font-size="11" text-anchor="middle" fill="#374151">72</text>
+<line x1="309.8" y1="48" x2="309.8" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="309.8" y1="263" x2="309.8" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="309.8" y="280" font-size="11" text-anchor="middle" fill="#374151">87</text>
+<line x1="368.3" y1="48" x2="368.3" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="368.3" y1="263" x2="368.3" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="368.3" y="280" font-size="11" text-anchor="middle" fill="#374151">102</text>
+<rect x="68" y="48" width="312" height="215" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="224.0" y="299" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Temperature (°C)</text>
+<text x="28" y="155.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" transform="rotate(-90 28 155.5)">Wet CO2 Permeance (GPU)</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.3" points="75.4,176.6 133.9,115.7 192.4,82.7 250.9,70.4 309.4,67.8 367.9,69.0"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.3" points="75.4,241.8 133.9,238.4 192.4,235.0 250.9,231.5 309.4,228.0 367.9,224.4"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.9" points="75.4,157.3 133.9,134.5 192.4,115.8 250.9,99.0 309.4,83.1 367.9,67.7"/>
+<text x="78" y="66" font-size="10.5" font-weight="bold" fill="#059669">— ★ Co-Doped O+N</text>
+<text x="78" y="80" font-size="10.5" font-weight="bold" fill="#d97706">— Pure Semiquinone-O</text>
+<text x="78" y="94" font-size="10.5" font-weight="bold" fill="#2563eb">— Pure Pyridinic-N</text>
+<text x="430" y="32" font-size="15" font-weight="bold" fill="#111827">b</text>
+<text x="624.0" y="32" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Breaking the Trade-Off at 27 °C (Wet Feed)</text>
+<line x1="468" y1="263.0" x2="780" y2="263.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="267.0" font-size="11" text-anchor="end" fill="#374151">10¹</text>
+<line x1="468" y1="191.3" x2="780" y2="191.3" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="195.3" font-size="11" text-anchor="end" fill="#374151">10²</text>
+<line x1="468" y1="119.7" x2="780" y2="119.7" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="123.7" font-size="11" text-anchor="end" fill="#374151">10³</text>
+<line x1="468" y1="48.0" x2="780" y2="48.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="52.0" font-size="11" text-anchor="end" fill="#374151">10⁴</text>
+<line x1="468.0" y1="48" x2="468.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="468.0" y1="263" x2="468.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="468.0" y="280" font-size="11" text-anchor="middle" fill="#374151">10³</text>
+<line x1="546.0" y1="48" x2="546.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="546.0" y1="263" x2="546.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="546.0" y="280" font-size="11" text-anchor="middle" fill="#374151">3.2×10³</text>
+<line x1="624.0" y1="48" x2="624.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="624.0" y1="263" x2="624.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="624.0" y="280" font-size="11" text-anchor="middle" fill="#374151">10⁴</text>
+<line x1="702.0" y1="48" x2="702.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="702.0" y1="263" x2="702.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="702.0" y="280" font-size="11" text-anchor="middle" fill="#374151">3.2×10⁴</text>
+<line x1="780.0" y1="48" x2="780.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="780.0" y1="263" x2="780.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="780.0" y="280" font-size="11" text-anchor="middle" fill="#374151">10⁵</text>
+<rect x="468" y="48" width="312" height="215" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="624.0" y="299" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Wet CO2 Permeance at 27 °C (GPU)</text>
+<text x="428" y="155.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" transform="rotate(-90 428 155.5)">Wet CO2/N2 Selectivity</text>
+<line x1="468" y1="173" x2="780" y2="243" stroke="#9ca3af" stroke-dasharray="5,4" stroke-width="1.6"/>
+<text x="480" y="236" font-size="10" fill="#6b7280">Conventional Polymer Target Bound</text>
+<circle cx="683.6" cy="176.9" r="6.5" fill="#d97706" stroke="#111827" stroke-width="1.3"/>
+<text x="665.6" y="194.9" font-size="10.5" font-weight="bold" fill="#d97706">Pure C=O (24.1k, 159)</text>
+<circle cx="588.6" cy="116.0" r="6.5" fill="#2563eb" stroke="#111827" stroke-width="1.3"/>
+<text x="598.6" y="132.0" font-size="10.5" font-weight="bold" fill="#2563eb">Pure Pyridinic-N (5.9k, 1125)</text>
+<circle cx="697.3" cy="102.5" r="6.5" fill="#059669" stroke="#111827" stroke-width="1.3"/>
+<text x="622.3" y="90.5" font-size="10.5" font-weight="bold" fill="#059669">★ Co-Doped O+N (29.5k, 1735)</text>
+</svg>
+
+  <div class="fig-caption">
+    <strong>Fig. 4 | Synergistic performance of the co-doped O&ndash;N&ndash;O&ndash;N&ndash;O&ndash;N Janus pore in wet flue gas.</strong> <strong>a</strong>, Wet CO<sub>2</sub> permeance across 27&ndash;102 &deg;C at PLD<sub>0</sub> = 3.05 &Aring; (3.0 mol% H<sub>2</sub>O). <strong>b</strong>, Room-temperature (27 &deg;C) wet CO<sub>2</sub>/N<sub>2</sub> selectivity versus CO<sub>2</sub> permeance, demonstrating simultaneous enhancement over both pure parent rims. *Values reported at &rho;<sub>pore</sub> = 1.5 &times; 10<sup>16</sup> m<sup>&minus;2</sup> with baseline &kappa; = 0.42 (parentheses: Langevin Bennett&ndash;Chandler &kappa;<sub>BC</sub>).
+  </div>
+</div>
+
+<h2>3. Discussion &amp; Experimental Realization</h2>
+<p>
+  Because room-temperature NH<sub>3</sub> doping of O<sub>3</sub>-etched graphene substitutes oxidized carbonyl edges progressively<sup>4</sup>, controlled sub-stoichiometric NH<sub>3</sub> dosing (targeting N 1<em>s</em> / O 1<em>s</em> XPS ratios near 1:1) provides an immediate experimental route to synthesize co-doped Janus <code>O&ndash;N</code> membranes. For hot uncooled stack gases (70&ndash;90 &deg;C), neat O<sub>3</sub>-etched C=O membranes already recover &gt;85&ndash;95% of dry CO<sub>2</sub> flux via thermal unpinning; for ambient or cooled wet gas (20&ndash;40 &deg;C), co-doped <code>O&ndash;N</code> rims maximize both permeance and selectivity without upstream dehydration.
+</p>
+
+<h2>4. Methods</h2>
+<p>
+  Periodic 19.68 &times; 34.08 &Aring; graphene supercells (250&ndash;258 atoms) were functionalized as <code>O6</code>, <code>N6</code>, and alternating <code>O&ndash;N&ndash;O&ndash;N&ndash;O&ndash;N</code> vacancies. Inductive charge shifts were solved via Rapp&eacute;&ndash;Goddard DFT chemical-potential equalization (&mu;<sub><em>i</em></sub> = &chi;<sub><em>i</em></sub><sup>0</sup> + &eta;<sub><em>i</em></sub><em>Q</em><sub><em>i</em></sub> + &sum;<sub><em>j</em>&ne;<em>i</em></sub> <em>J</em><sub><em>ij</em></sub><sup>scr</sup><em>Q</em><sub><em>j</em></sub> = &mu;<sub>eq</sub>). Nonbonded interactions combined OPLS-AA rim parameters with rigid 3-site TraPPE CO<sub>2</sub>/N<sub>2</sub> and SPC/E H<sub>2</sub>O models. Coupled 1D PMFs were integrated over molecular polar/azimuthal orientations (&alpha;, &phi;), thermal rim tilts {&theta;<sub><em>k</em></sub>}, and radial H<sub>2</sub>O recoil poses:
+</p>
+<div class="eq">
+  W(z) = &minus;RT ln &lang; &int; exp(&minus;[U<sub>w&ndash;host</sub> + U<sub>gas&ndash;host</sub>(z,&alpha;,&theta;) + U<sub>gas&ndash;w</sub>(z,&alpha;)] / RT) sin &alpha; d&alpha; &rang;<sub>&theta;, r<sub>w</sub></sub>
+</div>
+<p>
+  Permeances (GPU) were evaluated via Transition-State Theory across grand-canonical hydration probabilities <em>P</em>(<em>n</em><sub>H2O</sub> = 0,1,2 | <em>T</em>, <em>P</em><sub>H2O</sub>) alongside 2,500-step 3D Langevin rim trajectories and Bennett&ndash;Chandler recrossing transmission calculations at 300.15 K.
+</p>
+
+<div class="note-box">
+  <strong>Scope &amp; AI-Assistance Disclosure Template:</strong> Analytical statistical-mechanical integration, QEq charge equilibration, Langevin MD scripts, figure generation, and manuscript drafting were assisted by Google Antigravity AI and verified by the human author. This study presents an analytical/semi-classical statistical-mechanics and Langevin TST model; Quantum ESPRESSO PBE-D3 and 49-window all-atom LAMMPS Umbrella-Sampling input decks are included in the repository for cluster-scale trajectory validation.
+</div>
+
+<h2>References</h2>
+<ol class="refs">
+  <li>Sholl, D. S. &amp; Lively, R. P. Seven chemical separations to change the world. <em>Nature</em> <strong>532</strong>, 435&ndash;437 (2016).</li>
+  <li>Merkel, T. C., Lin, H., Wei, X. &amp; Baker, R. Power plant post-combustion carbon dioxide capture: An opportunity for membranes. <em>J. Membr. Sci.</em> <strong>359</strong>, 126&ndash;139 (2010).</li>
+  <li>Micari, M., Dakhchoune, M. &amp; Agrawal, K. V. Techno-economic assessment of postcombustion carbon capture using high-performance nanoporous single-layer graphene membranes. <em>J. Membr. Sci.</em> <strong>624</strong>, 119103 (2021).</li>
+  <li>Hsu, K.-J. et al. Graphene membranes with pyridinic nitrogen at pore edges for high-performance CO<sub>2</sub> capture. <em>Nat. Energy</em> <strong>9</strong>, 964&ndash;974 (2024).</li>
+  <li>Kim, H. W. et al. Selective gas transport through few-layered graphene and graphene oxide membranes. <em>Science</em> <strong>342</strong>, 91&ndash;95 (2013).</li>
+  <li>Li, H. et al. Ultrathin, molecular-sieving graphene oxide membranes for selective hydrogen separation. <em>Science</em> <strong>342</strong>, 95&ndash;98 (2013).</li>
+  <li>Li, W. et al. Molecular dynamics simulations of CO<sub>2</sub>/N<sub>2</sub> separation through two-dimensional graphene oxide membranes. <em>J. Phys. Chem. C</em> <strong>120</strong>, 26061&ndash;26066 (2016).</li>
+  <li>Zhou, F. et al. Ultrathin graphene oxide-based hollow fiber membranes with brush-like CO<sub>2</sub>-philic agent for highly efficient CO<sub>2</sub> capture. <em>Nat. Commun.</em> <strong>8</strong>, 2107 (2017).</li>
+  <li>Shen, J. et al. Membranes with fast and selective gas-transport channels of laminar graphene oxide for efficient CO<sub>2</sub> capture. <em>Angew. Chem. Int. Ed.</em> <strong>54</strong>, 578&ndash;582 (2015).</li>
+  <li>Li, X. et al. Mechanically robust and highly permselective PEG-PEI-GO/Pebax mixed matrix membranes for CO<sub>2</sub> capture. <em>ACS Appl. Mater. Interfaces</em> <strong>7</strong>, 5528&ndash;5537 (2015).</li>
+  <li>Jiang, D.-E., Cooper, V. R. &amp; Dai, S. Porous graphene as the ultimate membrane for gas separation. <em>Nano Lett.</em> <strong>9</strong>, 4019&ndash;4024 (2009).</li>
+  <li>Koenig, S. P., Wang, L., Pellegrino, J. &amp; Bunch, J. S. Selective molecular sieving through porous graphene. <em>Nat. Nanotechnol.</em> <strong>7</strong>, 728&ndash;732 (2012).</li>
+  <li>Huang, S. et al. Millimeter-scale single-crystalline nanoporous graphene membranes for gas separation. <em>Nat. Commun.</em> <strong>9</strong>, 2632 (2018).</li>
+  <li>He, G. et al. High-permeance polymer-functionalized single-layer graphene membranes that surpass the postcombustion carbon capture target. <em>Energy Environ. Sci.</em> <strong>12</strong>, 3305&ndash;3312 (2019).</li>
+  <li>Hao, J. et al. Scalable synthesis of CO<sub>2</sub>-selective porous single-layer graphene membranes. <em>Nat. Chem. Eng.</em> (2025).</li>
+  <li>Kocaman, C. et al. Scalable room temperature incorporation of CO<sub>2</sub>-selective &aring;ngstr&ouml;m-scale pores in graphene for carbon capture. <em>Nat. Commun.</em> <strong>16</strong> (2025).</li>
+  <li>Bondaz, L., Ronghe, A., Ayappa, K. G. &amp; Agrawal, K. V. Gated CO<sub>2</sub> permeation across dynamic graphene pores. <em>Nat. Commun.</em> <strong>16</strong>, 6252 (2025).</li>
+  <li>Drahushuk, L. W. &amp; Strano, M. S. Mechanisms of gas permeation through single layer graphene membranes. <em>Langmuir</em> <strong>28</strong>, 16671&ndash;16678 (2012).</li>
+  <li>Shan, M. et al. Influence of chemical functionalization on the CO<sub>2</sub>/N<sub>2</sub> separation performance of porous graphene membranes. <em>ACS Nano</em> <strong>6</strong>, 8309&ndash;8315 (2012).</li>
+  <li>Wu, T. et al. Fluorine-modified porous graphene as membrane for CO<sub>2</sub>/N<sub>2</sub> separation. <em>J. Phys. Chem. C</em> <strong>118</strong>, 7369&ndash;7376 (2014).</li>
+  <li>Gu, Z., Cai, Z., Elmegreen, B., Steiner, M. &amp; Luan, B. How water adsorbed on porous graphene affects CO<sub>2</sub> capture and separation. <em>Chem. Eng. J.</em> <strong>474</strong>, 145778 (2023).</li>
+</ol>
+
+</body>
+</html>
