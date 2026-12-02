@@ -1,0 +1,49 @@
+# LAMMPS Production Input Deck: 1D Umbrella Sampling of Ternary CO2/N2/H2O
+# Across Dynamic Semiquinone-O (C=O) or Pyridinic-N Single-Layer Graphene Nanopore
+# Force Fields: OPLS-AA (graphene + C=O/N rim) + TraPPE (CO2, N2) + SPC/E (H2O)
+
+units           real
+atom_style      full
+boundary        p p p
+
+pair_style      lj/cut/coul/long 12.0 12.0
+pair_modify     mix geometric tail yes
+kspace_style    pppm 1.0e-5
+bond_style      harmonic
+angle_style     harmonic
+dihedral_style  opls
+improper_style  cvff
+
+read_data       graphene_pore_ternary.data
+
+# Atom Type Mapping:
+# 1: CA_bulk (q=0.00, sig=3.55 A, eps=0.070 kcal/mol)
+# 2: C_rim   (q=+0.46 for C=O | +0.26 for Pyr-N, sig=3.55 A, eps=0.070 kcal/mol)
+# 3: O_rim / N_rim (O: q=-0.46, sig=2.96, eps=0.210 | N: q=-0.52, sig=3.25, eps=0.170)
+# 4: C_CO2   (q=+0.70, sig=2.80, eps=0.0536)
+# 5: O_CO2   (q=-0.35, sig=3.05, eps=0.1570)
+# 6: N_N2    (q=-0.482, sig=3.31, eps=0.0715; massless COM site carries +0.964)
+# 7: O_H2O   (q=-0.8476, sig=3.166, eps=0.1553)
+# 8: H_H2O   (q=+0.4238, sig=0.000, eps=0.0000)
+
+group           anchor_outer type 1
+group           flexible_rim type 2 3
+group           water        type 7 8
+group           probe_gas    molecule 2
+
+# Freeze only outer graphene frame (>7 A from pore center) so pore rim flexes naturally!
+fix             freeze_frame anchor_outer setforce 0.0 0.0 0.0
+fix             shake_w      water shake 1.0e-5 20 0 b 2 a 2
+
+velocity        flexible_rim create ${TEMP} 4928459 mom yes rot yes dist gaussian
+fix             nvt_dyn      all nvt temp ${TEMP} ${TEMP} 100.0
+
+# Umbrella harmonic window at z_target (sweep z_target from -6.0 to +6.0 A in 0.25 A windows -> WHAM)
+fix             umb probe_gas spring tether 15.0 NULL NULL ${Z_TARGET} 0.0
+
+timestep        1.0
+thermo          2000
+run             200000    # 200 ps equilibration per window
+reset_timestep  0
+fix             zlog all print 50 "$(step) $(xcm(probe_gas,z))" file umbrella_z_${Z_TARGET}.dat screen no
+run             2000000   # 2.0 ns production sampling per window -> feed to WHAM / MBAR

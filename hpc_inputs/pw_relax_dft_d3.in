@@ -1,0 +1,39 @@
+&CONTROL
+  calculation = 'relax',
+  prefix      = 'graphene_pore_ternary',
+  pseudo_dir  = './pseudo',
+  outdir      = './tmp',
+  forc_conv_thr = 1.0d-4
+/
+&SYSTEM
+  ibrav       = 0,
+  nat         = 256,
+  ntyp        = 4,
+  ecutwfc     = 55.0,
+  ecutrho     = 450.0,
+  occupations = 'smearing',
+  smearing    = 'mv',
+  degauss     = 0.01,
+  vdw_corr    = 'dft-d3',
+  dftd3_version = 4,
+  assume_isolated = '2D'
+/
+&ELECTRONS
+  conv_thr    = 1.0d-7,
+  mixing_beta = 0.35
+/
+&IONS
+  ion_dynamics = 'bfgs'
+/
+ATOMIC_SPECIES
+  C  12.011  C.pbe-n-kjpaw_psl.1.0.0.UPF
+  O  15.999  O.pbe-n-kjpaw_psl.1.0.0.UPF
+  N  14.007  N.pbe-n-kjpaw_psl.1.0.0.UPF
+  H   1.008  H.pbe-kjpaw_psl.1.0.0.UPF
+K_POINTS gamma
+CELL_PARAMETERS angstrom
+  19.6762   0.0000   0.0000
+   0.0000  34.0800   0.0000
+   0.0000   0.0000  28.0000
+# Paste coordinates from ../structures/graphene_pore_semiquinone_O.xyz or graphene_pore_pyridinic_N.xyz
+# Follow with pp.x + DDEC6 / Bader charge extraction to refine rim partial charges and H2O binding!
