@@ -28,7 +28,7 @@ endobj
 << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R /F5 7 0 R /F6 8 0 R >> >>
 endobj
 10 0 obj
-<< /Length 14741 >>
+<< /Length 14730 >>
 stream
 BT 0.020 0.520 0.380 rg /F5 8.20 Tf 50.00 791.89 Td (COMPUTATIONAL RESEARCH PREPRINT  |  2D NANOPOROUS MEMBRANES & STATISTICAL MECHANICS) Tj ET
 q [] 0 d 1.40 w 0.020 0.520 0.380 RG 50.00 787.89 m 545.28 787.89 l S Q
@@ -36,7 +36,7 @@ BT 0.050 0.080 0.150 rg /F5 15.50 Tf 50.00 769.89 Td (Breaking the Moisture-Perm
 BT 0.050 0.080 0.150 rg /F5 15.50 Tf 50.00 750.39 Td (Graphene via Alternating Oxygen-Nitrogen Janus Rim Gating) Tj ET
 BT 0.080 0.110 0.180 rg /F5 11.00 Tf 50.00 726.89 Td (Dinesh Kumar*) Tj ET
 BT 0.250 0.300 0.380 rg /F3 9.40 Tf 50.00 711.39 Td (Department of Chemical Engineering, Indian Institute of Science \(IISc\), Bengaluru 560012, India) Tj ET
-BT 0.020 0.450 0.340 rg /F4 8.40 Tf 50.00 697.39 Td (*Corresponding author: kdinesh@iisc.ac.in | ORCID: 0000-0003-0820-9100 \(https://orcid.org/0000-0003-0820-9100\)) Tj ET
+BT 0.020 0.450 0.340 rg /F4 8.40 Tf 50.00 697.39 Td (*Corresponding author: kdinesh@iisc.ac.in | ORCID: 0000-0003-0820-9100 | DOI: 10.5281/zenodo.24761158) Tj ET
 q 0.960 0.980 0.990 rg 0.80 w 0.150 0.220 0.320 RG 50.00 506.79 495.28 180.40 re B Q
 q [] 0 d 3.00 w 0.020 0.520 0.380 RG 50.00 687.19 m 50.00 506.79 l S Q
 BT 0.080 0.100 0.160 rg /F1 9.30 Tf 61.00 675.19 Td (ABSTRACT - Atomically thin, nanoporous single-layer graphene membranes promise transformative energy) Tj ET
@@ -260,7 +260,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 9 0 R /Contents 12 0 R >>
 endobj
 14 0 obj
-<< /Length 12090 >>
+<< /Length 12059 >>
 stream
 BT 0.450 0.480 0.520 rg /F4 8.00 Tf 50.00 811.89 Td (D. Kumar  |  Co-Doped Janus Graphene Nanopores for Wet Flue-Gas CO2/N2 Capture) Tj ET
 BT 0.450 0.480 0.520 rg /F4 8.00 Tf 503.28 811.89 Td (Page 3) Tj ET
@@ -361,47 +361,48 @@ BT 0.070 0.090 0.150 rg /F1 10.20 Tf 50.00 348.89 Td (chemical-potential equaliz
 BT 0.070 0.090 0.150 rg /F1 10.20 Tf 50.00 334.49 Td (3-site TraPPE CO2/N2 and SPC/E H2O models. One-dimensional PMFs W\(z\) were integrated over molecular) Tj ET
 BT 0.070 0.090 0.150 rg /F1 10.20 Tf 50.00 320.09 Td (orientations \(alpha, phi\), thermal rim tilts {theta_k}, and radial H2O recoil poses alongside 2,500-step) Tj ET
 BT 0.070 0.090 0.150 rg /F1 10.20 Tf 50.00 305.69 Td (3D Langevin trajectories and Transition-State Theory permeance evaluation at rho_pore = 1.5e16 m^-2.) Tj ET
-BT 0.070 0.090 0.150 rg /F1 10.20 Tf 50.00 291.29 Td (Note: Quantum ESPRESSO PBE-D3 and 49-window LAMMPS Umbrella-Sampling input decks are included in the) Tj ET
-BT 0.070 0.090 0.150 rg /F1 10.20 Tf 50.00 276.89 Td (repository for cluster-scale trajectory validation; simulation scripting and manuscript drafting were) Tj ET
-BT 0.070 0.090 0.150 rg /F1 10.20 Tf 50.00 262.49 Td (assisted by Google Antigravity AI and verified by the author.) Tj ET
-BT 0.060 0.090 0.160 rg /F5 12.20 Tf 50.00 236.09 Td (References) Tj ET
-q [] 0 d 0.80 w 0.750 0.800 0.860 RG 50.00 232.09 m 545.28 232.09 l S Q
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 218.09 Td (1. Sholl, D. S. & Lively, R. P. Seven chemical separations to change the world. Nature 532, 435-437 \(2016\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 205.49 Td (2. Merkel, T. C. et al. Power plant post-combustion carbon dioxide capture. J. Membr. Sci. 359, 126-139 \(2010\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 192.89 Td (3. Micari, M., Dakhchoune, M. & Agrawal, K. V. Techno-economic assessment of nanoporous graphene. J. Membr. Sci. 624, 119103) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 182.09 Td (\(2021\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 169.49 Td (4. Hsu, K.-J. et al. Graphene membranes with pyridinic nitrogen at pore edges for CO2 capture. Nat. Energy 9, 964-974 \(2024\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 156.89 Td (5. Kim, H. W. et al. Selective gas transport through few-layered graphene and GO membranes. Science 342, 91-95 \(2013\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 144.29 Td (6. Li, H. et al. Ultrathin, molecular-sieving graphene oxide membranes. Science 342, 95-98 \(2013\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 131.69 Td (7. Li, W. et al. MD simulations of CO2/N2 separation through 2D GO membranes. J. Phys. Chem. C 120, 26061-26066 \(2016\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 119.09 Td (8. Zhou, F. et al. Ultrathin GO hollow fiber membranes with brush-like CO2-philic agent. Nat. Commun. 8, 2107 \(2017\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 106.49 Td (9. Shen, J. et al. Fast and selective gas-transport channels of laminar GO. Angew. Chem. Int. Ed. 54, 578-582 \(2015\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 93.89 Td (10. Li, X. et al. PEG-PEI-GO/Pebax mixed matrix membranes for CO2 capture. ACS Appl. Mater. Interfaces 7, 5528-5537 \(2015\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 81.29 Td (11. Jiang, D.-E., Cooper, V. R. & Dai, S. Porous graphene as the ultimate membrane. Nano Lett. 9, 4019-4024 \(2009\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 68.69 Td (12. Koenig, S. P. et al. Selective molecular sieving through porous graphene. Nat. Nanotechnol. 7, 728-732 \(2012\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 10.20 Tf 50.00 291.29 Td (Code & Data Availability: Open-source simulation scripts, atomic supercells, and Quantum ESPRESSO /) Tj ET
+BT 0.070 0.090 0.150 rg /F1 10.20 Tf 50.00 276.89 Td (LAMMPS validation decks are archived at https://github.com/dineshjingar2001/janus-graphene-nanopore-co2) Tj ET
+BT 0.070 0.090 0.150 rg /F1 10.20 Tf 50.00 262.49 Td (\(DOI: 10.5281/zenodo.24761158\). Simulation scripting and manuscript drafting were assisted by Google) Tj ET
+BT 0.070 0.090 0.150 rg /F1 10.20 Tf 50.00 248.09 Td (Antigravity AI and verified by the author.) Tj ET
+BT 0.060 0.090 0.160 rg /F5 12.20 Tf 50.00 221.69 Td (References) Tj ET
+q [] 0 d 0.80 w 0.750 0.800 0.860 RG 50.00 217.69 m 545.28 217.69 l S Q
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 203.69 Td (1. Sholl, D. S. & Lively, R. P. Seven chemical separations to change the world. Nature 532, 435-437 \(2016\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 191.09 Td (2. Merkel, T. C. et al. Power plant post-combustion carbon dioxide capture. J. Membr. Sci. 359, 126-139 \(2010\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 178.49 Td (3. Micari, M., Dakhchoune, M. & Agrawal, K. V. Techno-economic assessment of nanoporous graphene. J. Membr. Sci. 624, 119103) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 167.69 Td (\(2021\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 155.09 Td (4. Hsu, K.-J. et al. Graphene membranes with pyridinic nitrogen at pore edges for CO2 capture. Nat. Energy 9, 964-974 \(2024\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 142.49 Td (5. Kim, H. W. et al. Selective gas transport through few-layered graphene and GO membranes. Science 342, 91-95 \(2013\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 129.89 Td (6. Li, H. et al. Ultrathin, molecular-sieving graphene oxide membranes. Science 342, 95-98 \(2013\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 117.29 Td (7. Li, W. et al. MD simulations of CO2/N2 separation through 2D GO membranes. J. Phys. Chem. C 120, 26061-26066 \(2016\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 104.69 Td (8. Zhou, F. et al. Ultrathin GO hollow fiber membranes with brush-like CO2-philic agent. Nat. Commun. 8, 2107 \(2017\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 92.09 Td (9. Shen, J. et al. Fast and selective gas-transport channels of laminar GO. Angew. Chem. Int. Ed. 54, 578-582 \(2015\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 79.49 Td (10. Li, X. et al. PEG-PEI-GO/Pebax mixed matrix membranes for CO2 capture. ACS Appl. Mater. Interfaces 7, 5528-5537 \(2015\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 66.89 Td (11. Jiang, D.-E., Cooper, V. R. & Dai, S. Porous graphene as the ultimate membrane. Nano Lett. 9, 4019-4024 \(2009\).) Tj ET
 endstream
 endobj
 15 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 9 0 R /Contents 14 0 R >>
 endobj
 16 0 obj
-<< /Length 2149 >>
+<< /Length 2326 >>
 stream
 BT 0.450 0.480 0.520 rg /F4 8.00 Tf 50.00 811.89 Td (D. Kumar  |  Co-Doped Janus Graphene Nanopores for Wet Flue-Gas CO2/N2 Capture) Tj ET
 BT 0.450 0.480 0.520 rg /F4 8.00 Tf 503.28 811.89 Td (Page 4) Tj ET
 q [] 0 d 0.50 w 0.820 0.850 0.880 RG 50.00 806.89 m 545.28 806.89 l S Q
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 791.89 Td (13. Huang, S. et al. Millimeter-scale single-crystalline nanoporous graphene membranes. Nat. Commun. 9, 2632 \(2018\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 779.29 Td (14. He, G. et al. High-permeance polymer-functionalized single-layer graphene membranes. Energy Environ. Sci. 12, 3305-3312) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 768.49 Td (\(2019\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 755.89 Td (15. Hao, J. et al. Scalable synthesis of CO2-selective porous single-layer graphene membranes. Nat. Chem. Eng. \(2025\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 743.29 Td (16. Kocaman, C. et al. Scalable room temperature incorporation of CO2-selective pores in graphene. Nat. Commun. 16 \(2025\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 730.69 Td (17. Bondaz, L., Ronghe, A., Ayappa, K. G. & Agrawal, K. V. Gated CO2 permeation across dynamic graphene pores. Nat. Commun. 16,) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 719.89 Td (6252 \(2025\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 707.29 Td (18. Drahushuk, L. W. & Strano, M. S. Mechanisms of gas permeation through single layer graphene. Langmuir 28, 16671-16678) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 696.49 Td (\(2012\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 683.89 Td (19. Shan, M. et al. Chemical functionalization on CO2/N2 separation of porous graphene. ACS Nano 6, 8309-8315 \(2012\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 671.29 Td (20. Wu, T. et al. Fluorine-modified porous graphene as membrane for CO2/N2 separation. J. Phys. Chem. C 118, 7369-7376 \(2014\).) Tj ET
-BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 658.69 Td (21. Gu, Z. et al. How water adsorbed on porous graphene affects CO2 capture and separation. Chem. Eng. J. 474, 145778 \(2023\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 791.89 Td (12. Koenig, S. P. et al. Selective molecular sieving through porous graphene. Nat. Nanotechnol. 7, 728-732 \(2012\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 779.29 Td (13. Huang, S. et al. Millimeter-scale single-crystalline nanoporous graphene membranes. Nat. Commun. 9, 2632 \(2018\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 766.69 Td (14. He, G. et al. High-permeance polymer-functionalized single-layer graphene membranes. Energy Environ. Sci. 12, 3305-3312) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 755.89 Td (\(2019\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 743.29 Td (15. Hao, J. et al. Scalable synthesis of CO2-selective porous single-layer graphene membranes. Nat. Chem. Eng. \(2025\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 730.69 Td (16. Kocaman, C. et al. Scalable room temperature incorporation of CO2-selective pores in graphene. Nat. Commun. 16 \(2025\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 718.09 Td (17. Bondaz, L., Ronghe, A., Ayappa, K. G. & Agrawal, K. V. Gated CO2 permeation across dynamic graphene pores. Nat. Commun. 16,) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 707.29 Td (6252 \(2025\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 694.69 Td (18. Drahushuk, L. W. & Strano, M. S. Mechanisms of gas permeation through single layer graphene. Langmuir 28, 16671-16678) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 683.89 Td (\(2012\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 671.29 Td (19. Shan, M. et al. Chemical functionalization on CO2/N2 separation of porous graphene. ACS Nano 6, 8309-8315 \(2012\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 658.69 Td (20. Wu, T. et al. Fluorine-modified porous graphene as membrane for CO2/N2 separation. J. Phys. Chem. C 118, 7369-7376 \(2014\).) Tj ET
+BT 0.070 0.090 0.150 rg /F1 8.30 Tf 50.00 646.09 Td (21. Gu, Z. et al. How water adsorbed on porous graphene affects CO2 capture and separation. Chem. Eng. J. 474, 145778 \(2023\).) Tj ET
 endstream
 endobj
 17 0 obj
@@ -420,15 +421,15 @@ xref
 0000000639 00000 n 
 0000000734 00000 n 
 0000000827 00000 n 
-0000015622 00000 n 
-0000015734 00000 n 
-0000031212 00000 n 
-0000031324 00000 n 
-0000043468 00000 n 
-0000043580 00000 n 
-0000045782 00000 n 
+0000015611 00000 n 
+0000015723 00000 n 
+0000031201 00000 n 
+0000031313 00000 n 
+0000043426 00000 n 
+0000043538 00000 n 
+0000045917 00000 n 
 trailer
 << /Size 18 /Root 1 0 R >>
 startxref
-45894
+46029
 %%EOF
