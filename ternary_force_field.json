@@ -1,0 +1,94 @@
+{
+  "units": {
+    "sigma": "Angstrom",
+    "epsilon": "kJ/mol",
+    "charge": "e",
+    "k_tilt": "kJ/(mol*rad^2)"
+  },
+  "combining_rule": "Lorentz-Berthelot (geometric epsilon, arithmetic sigma)",
+  "host_rim_chemistries": {
+    "semiquinone_O": {
+      "source": "OPLS-AA quinone/carbonyl + Bondaz et al. Nat. Commun. 2025",
+      "C_carbonyl": {
+        "sigma": 3.55,
+        "epsilon": 0.293,
+        "charge": 0.46
+      },
+      "O_semiquinone": {
+        "sigma": 2.96,
+        "epsilon": 0.879,
+        "charge": -0.46,
+        "bond_A": 1.23
+      },
+      "k_tilt_out_of_plane": 20.0,
+      "geometry_note": "Exocyclic C=O flap singly anchored to rim; large out-of-plane wagging amplitude"
+    },
+    "pyridinic_N": {
+      "source": "OPLS-AA pyridine heterocycle + Hsu/Agrawal Nat. Energy 2024",
+      "C_alpha": {
+        "sigma": 3.55,
+        "epsilon": 0.293,
+        "charge": 0.26
+      },
+      "N_pyridinic": {
+        "sigma": 3.25,
+        "epsilon": 0.711,
+        "charge": -0.52,
+        "bond_A": 0.0
+      },
+      "k_tilt_out_of_plane": 85.0,
+      "geometry_note": "Endocyclic sp2 N locked on two sides in aromatic ring; ~4.25x stiffer out-of-plane than C=O"
+    }
+  },
+  "ternary_gases": {
+    "CO2_TraPPE": [
+      {
+        "site": "C",
+        "offset_A": 0.0,
+        "sigma": 2.8,
+        "epsilon": 0.224,
+        "charge": 0.7
+      },
+      {
+        "site": "O",
+        "offset_A": 1.16,
+        "sigma": 3.05,
+        "epsilon": 0.657,
+        "charge": -0.35
+      }
+    ],
+    "N2_TraPPE": [
+      {
+        "site": "COM",
+        "offset_A": 0.0,
+        "sigma": 0.0,
+        "epsilon": 0.0,
+        "charge": 0.964
+      },
+      {
+        "site": "N",
+        "offset_A": 0.55,
+        "sigma": 3.31,
+        "epsilon": 0.299,
+        "charge": -0.482
+      }
+    ],
+    "H2O_SPCE": [
+      {
+        "site": "O",
+        "bond_A": 0.0,
+        "sigma": 3.166,
+        "epsilon": 0.65,
+        "charge": -0.8476
+      },
+      {
+        "site": "H",
+        "bond_A": 1.0,
+        "angle_deg": 109.47,
+        "sigma": 0.0,
+        "epsilon": 0.0,
+        "charge": 0.4238
+      }
+    ]
+  }
+}

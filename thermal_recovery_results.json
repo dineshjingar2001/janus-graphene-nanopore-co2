@@ -1,0 +1,418 @@
+{
+  "compositions": {
+    "3pct_H2O": {
+      "H2O_mol_pct": 3.0,
+      "CO2_mol_pct": 14.5,
+      "N2_mol_pct": 82.5,
+      "P_H2O_bar": 0.03
+    },
+    "8pct_H2O": {
+      "H2O_mol_pct": 8.0,
+      "CO2_mol_pct": 13.8,
+      "N2_mol_pct": 78.2,
+      "P_H2O_bar": 0.08
+    }
+  },
+  "temps_K": [
+    300,
+    315,
+    330,
+    345,
+    360,
+    375
+  ],
+  "temps_C": [
+    26.9,
+    41.9,
+    56.9,
+    71.9,
+    86.9,
+    101.9
+  ],
+  "pores": {
+    "2.80": {
+      "nominal_pld_A": 2.8,
+      "h2o_bind_kj": -62.28,
+      "3pct_H2O": [
+        {
+          "T_K": 300,
+          "T_C": 26.9,
+          "unpinned_pct": 16.1,
+          "dry_CO2_gpu": 38008.2,
+          "humid_CO2_gpu": 6100.4,
+          "recovery_pct": 16.1,
+          "decrease_pct": 83.9,
+          "selectivity": 7551.5
+        },
+        {
+          "T_K": 315,
+          "T_C": 41.9,
+          "unpinned_pct": 40.8,
+          "dry_CO2_gpu": 43785.6,
+          "humid_CO2_gpu": 17860.2,
+          "recovery_pct": 40.8,
+          "decrease_pct": 59.2,
+          "selectivity": 5671.3
+        },
+        {
+          "T_K": 330,
+          "T_C": 56.9,
+          "unpinned_pct": 67.7,
+          "dry_CO2_gpu": 49742.7,
+          "humid_CO2_gpu": 33665.9,
+          "recovery_pct": 67.7,
+          "decrease_pct": 32.3,
+          "selectivity": 4369.7
+        },
+        {
+          "T_K": 345,
+          "T_C": 71.9,
+          "unpinned_pct": 85.0,
+          "dry_CO2_gpu": 55831.6,
+          "humid_CO2_gpu": 47473.7,
+          "recovery_pct": 85.0,
+          "decrease_pct": 15.0,
+          "selectivity": 3443.6
+        },
+        {
+          "T_K": 360,
+          "T_C": 86.9,
+          "unpinned_pct": 93.4,
+          "dry_CO2_gpu": 55908.7,
+          "humid_CO2_gpu": 52202.0,
+          "recovery_pct": 93.4,
+          "decrease_pct": 6.6,
+          "selectivity": 2495.6
+        },
+        {
+          "T_K": 375,
+          "T_C": 101.9,
+          "unpinned_pct": 97.0,
+          "dry_CO2_gpu": 54779.1,
+          "humid_CO2_gpu": 53141.3,
+          "recovery_pct": 97.0,
+          "decrease_pct": 3.0,
+          "selectivity": 1817.5
+        }
+      ],
+      "8pct_H2O": [
+        {
+          "T_K": 300,
+          "T_C": 26.9,
+          "unpinned_pct": 13.7,
+          "dry_CO2_gpu": 38008.2,
+          "humid_CO2_gpu": 5207.2,
+          "recovery_pct": 13.7,
+          "decrease_pct": 86.3,
+          "selectivity": 7549.5
+        },
+        {
+          "T_K": 315,
+          "T_C": 41.9,
+          "unpinned_pct": 19.3,
+          "dry_CO2_gpu": 43785.6,
+          "humid_CO2_gpu": 8455.1,
+          "recovery_pct": 19.3,
+          "decrease_pct": 80.7,
+          "selectivity": 5665.2
+        },
+        {
+          "T_K": 330,
+          "T_C": 56.9,
+          "unpinned_pct": 43.3,
+          "dry_CO2_gpu": 49742.7,
+          "humid_CO2_gpu": 21518.8,
+          "recovery_pct": 43.3,
+          "decrease_pct": 56.7,
+          "selectivity": 4367.6
+        },
+        {
+          "T_K": 345,
+          "T_C": 71.9,
+          "unpinned_pct": 67.8,
+          "dry_CO2_gpu": 55831.6,
+          "humid_CO2_gpu": 37848.4,
+          "recovery_pct": 67.8,
+          "decrease_pct": 32.2,
+          "selectivity": 3442.7
+        },
+        {
+          "T_K": 360,
+          "T_C": 86.9,
+          "unpinned_pct": 84.0,
+          "dry_CO2_gpu": 55908.7,
+          "humid_CO2_gpu": 46974.7,
+          "recovery_pct": 84.0,
+          "decrease_pct": 16.0,
+          "selectivity": 2495.2
+        },
+        {
+          "T_K": 375,
+          "T_C": 101.9,
+          "unpinned_pct": 92.4,
+          "dry_CO2_gpu": 54779.1,
+          "humid_CO2_gpu": 50610.6,
+          "recovery_pct": 92.4,
+          "decrease_pct": 7.6,
+          "selectivity": 1817.3
+        }
+      ]
+    },
+    "3.15": {
+      "nominal_pld_A": 3.15,
+      "h2o_bind_kj": -58.48,
+      "3pct_H2O": [
+        {
+          "T_K": 300,
+          "T_C": 26.9,
+          "unpinned_pct": 49.5,
+          "dry_CO2_gpu": 59074.5,
+          "humid_CO2_gpu": 29273.0,
+          "recovery_pct": 49.6,
+          "decrease_pct": 50.4,
+          "selectivity": 12.6
+        },
+        {
+          "T_K": 315,
+          "T_C": 41.9,
+          "unpinned_pct": 75.3,
+          "dry_CO2_gpu": 59768.9,
+          "humid_CO2_gpu": 45057.8,
+          "recovery_pct": 75.4,
+          "decrease_pct": 24.6,
+          "selectivity": 11.6
+        },
+        {
+          "T_K": 330,
+          "T_C": 56.9,
+          "unpinned_pct": 89.5,
+          "dry_CO2_gpu": 58394.8,
+          "humid_CO2_gpu": 52262.8,
+          "recovery_pct": 89.5,
+          "decrease_pct": 10.5,
+          "selectivity": 10.3
+        },
+        {
+          "T_K": 345,
+          "T_C": 71.9,
+          "unpinned_pct": 95.5,
+          "dry_CO2_gpu": 57111.2,
+          "humid_CO2_gpu": 54586.8,
+          "recovery_pct": 95.6,
+          "decrease_pct": 4.4,
+          "selectivity": 10.0
+        },
+        {
+          "T_K": 360,
+          "T_C": 86.9,
+          "unpinned_pct": 98.0,
+          "dry_CO2_gpu": 55908.7,
+          "humid_CO2_gpu": 54828.7,
+          "recovery_pct": 98.1,
+          "decrease_pct": 1.9,
+          "selectivity": 10.0
+        },
+        {
+          "T_K": 375,
+          "T_C": 101.9,
+          "unpinned_pct": 99.1,
+          "dry_CO2_gpu": 54779.1,
+          "humid_CO2_gpu": 54292.4,
+          "recovery_pct": 99.1,
+          "decrease_pct": 0.9,
+          "selectivity": 10.0
+        }
+      ],
+      "8pct_H2O": [
+        {
+          "T_K": 300,
+          "T_C": 26.9,
+          "unpinned_pct": 45.2,
+          "dry_CO2_gpu": 59074.5,
+          "humid_CO2_gpu": 26796.6,
+          "recovery_pct": 45.4,
+          "decrease_pct": 54.6,
+          "selectivity": 12.6
+        },
+        {
+          "T_K": 315,
+          "T_C": 41.9,
+          "unpinned_pct": 52.9,
+          "dry_CO2_gpu": 59768.9,
+          "humid_CO2_gpu": 31691.6,
+          "recovery_pct": 53.0,
+          "decrease_pct": 47.0,
+          "selectivity": 11.5
+        },
+        {
+          "T_K": 330,
+          "T_C": 56.9,
+          "unpinned_pct": 75.9,
+          "dry_CO2_gpu": 58394.8,
+          "humid_CO2_gpu": 44404.1,
+          "recovery_pct": 76.0,
+          "decrease_pct": 24.0,
+          "selectivity": 10.3
+        },
+        {
+          "T_K": 345,
+          "T_C": 71.9,
+          "unpinned_pct": 88.9,
+          "dry_CO2_gpu": 57111.2,
+          "humid_CO2_gpu": 50825.6,
+          "recovery_pct": 89.0,
+          "decrease_pct": 11.0,
+          "selectivity": 10.0
+        },
+        {
+          "T_K": 360,
+          "T_C": 86.9,
+          "unpinned_pct": 95.0,
+          "dry_CO2_gpu": 55908.7,
+          "humid_CO2_gpu": 53111.8,
+          "recovery_pct": 95.0,
+          "decrease_pct": 5.0,
+          "selectivity": 10.0
+        },
+        {
+          "T_K": 375,
+          "T_C": 101.9,
+          "unpinned_pct": 97.6,
+          "dry_CO2_gpu": 54779.1,
+          "humid_CO2_gpu": 53497.5,
+          "recovery_pct": 97.7,
+          "decrease_pct": 2.3,
+          "selectivity": 10.0
+        }
+      ]
+    },
+    "3.40": {
+      "nominal_pld_A": 3.4,
+      "h2o_bind_kj": -56.81,
+      "3pct_H2O": [
+        {
+          "T_K": 300,
+          "T_C": 26.9,
+          "unpinned_pct": 66.0,
+          "dry_CO2_gpu": 61244.9,
+          "humid_CO2_gpu": 41100.2,
+          "recovery_pct": 67.1,
+          "decrease_pct": 32.9,
+          "selectivity": 9.9
+        },
+        {
+          "T_K": 315,
+          "T_C": 41.9,
+          "unpinned_pct": 85.3,
+          "dry_CO2_gpu": 59768.9,
+          "humid_CO2_gpu": 51375.5,
+          "recovery_pct": 86.0,
+          "decrease_pct": 14.0,
+          "selectivity": 9.9
+        },
+        {
+          "T_K": 330,
+          "T_C": 56.9,
+          "unpinned_pct": 94.0,
+          "dry_CO2_gpu": 58394.8,
+          "humid_CO2_gpu": 55087.3,
+          "recovery_pct": 94.3,
+          "decrease_pct": 5.7,
+          "selectivity": 10.0
+        },
+        {
+          "T_K": 345,
+          "T_C": 71.9,
+          "unpinned_pct": 97.5,
+          "dry_CO2_gpu": 57111.2,
+          "humid_CO2_gpu": 55776.8,
+          "recovery_pct": 97.7,
+          "decrease_pct": 2.3,
+          "selectivity": 10.0
+        },
+        {
+          "T_K": 360,
+          "T_C": 86.9,
+          "unpinned_pct": 98.9,
+          "dry_CO2_gpu": 55908.7,
+          "humid_CO2_gpu": 55337.9,
+          "recovery_pct": 99.0,
+          "decrease_pct": 1.0,
+          "selectivity": 10.0
+        },
+        {
+          "T_K": 375,
+          "T_C": 101.9,
+          "unpinned_pct": 99.5,
+          "dry_CO2_gpu": 54779.1,
+          "humid_CO2_gpu": 54523.5,
+          "recovery_pct": 99.5,
+          "decrease_pct": 0.5,
+          "selectivity": 10.0
+        }
+      ],
+      "8pct_H2O": [
+        {
+          "T_K": 300,
+          "T_C": 26.9,
+          "unpinned_pct": 62.2,
+          "dry_CO2_gpu": 61244.9,
+          "humid_CO2_gpu": 38840.7,
+          "recovery_pct": 63.4,
+          "decrease_pct": 36.6,
+          "selectivity": 9.9
+        },
+        {
+          "T_K": 315,
+          "T_C": 41.9,
+          "unpinned_pct": 68.3,
+          "dry_CO2_gpu": 59768.9,
+          "humid_CO2_gpu": 41660.8,
+          "recovery_pct": 69.7,
+          "decrease_pct": 30.3,
+          "selectivity": 9.9
+        },
+        {
+          "T_K": 330,
+          "T_C": 56.9,
+          "unpinned_pct": 85.4,
+          "dry_CO2_gpu": 58394.8,
+          "humid_CO2_gpu": 50349.7,
+          "recovery_pct": 86.2,
+          "decrease_pct": 13.8,
+          "selectivity": 9.9
+        },
+        {
+          "T_K": 345,
+          "T_C": 71.9,
+          "unpinned_pct": 93.5,
+          "dry_CO2_gpu": 57111.2,
+          "humid_CO2_gpu": 53687.7,
+          "recovery_pct": 94.0,
+          "decrease_pct": 6.0,
+          "selectivity": 10.0
+        },
+        {
+          "T_K": 360,
+          "T_C": 86.9,
+          "unpinned_pct": 97.0,
+          "dry_CO2_gpu": 55908.7,
+          "humid_CO2_gpu": 54418.0,
+          "recovery_pct": 97.3,
+          "decrease_pct": 2.7,
+          "selectivity": 10.0
+        },
+        {
+          "T_K": 375,
+          "T_C": 101.9,
+          "unpinned_pct": 98.6,
+          "dry_CO2_gpu": 54779.1,
+          "humid_CO2_gpu": 54103.8,
+          "recovery_pct": 98.8,
+          "decrease_pct": 1.2,
+          "selectivity": 10.0
+        }
+      ]
+    }
+  }
+}

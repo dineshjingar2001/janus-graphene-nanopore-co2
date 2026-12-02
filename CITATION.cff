@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this simulation suite, atomic structures, or manuscript in your research, please cite it using the metadata below."
+type: software
+title: "Breaking the Moisture-Permeance Trade-Off in Nanoporous Graphene via Alternating Oxygen-Nitrogen Janus Rim Gating"
+authors:
+  - family-names: "Kumar"
+    given-names: "Dinesh"
+    email: "kdinesh@iisc.ac.in"
+    affiliation: "Department of Chemical Engineering, Indian Institute of Science (IISc), Bengaluru 560012, India"
+    orcid: "https://orcid.org/0000-0003-0820-9100"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: "MIT"
+keywords:
+  - nanoporous graphene
+  - carbon capture
+  - CO2/N2 separation
+  - dynamic pore gating
+  - Janus nanopore
+  - statistical mechanics
+  - molecular dynamics
+abstract: >-
+  Statistical-mechanics, DFT-parameterized Rappe-Goddard charge equilibration (QEq),
+  3D Langevin rim dynamics, and Transition-State Theory simulation suite modeling ternary
+  wet flue-gas (CO2/N2/H2O) permeation across pure semiquinone-O (O6), pure pyridinic-N (N6),
+  and alternating co-doped O-N-O-N-O-N Janus single-layer graphene nanopores (300-375 K).

@@ -1,0 +1,71 @@
+{
+  "temperature_C": 27.0,
+  "temperature_K": 300.15,
+  "nominal_pld_A": 3.05,
+  "feed_composition": {
+    "CO2_mol_pct": 14.5,
+    "N2_mol_pct": 82.5,
+    "H2O_mol_pct": 3.0,
+    "RH_pct": 85,
+    "P_bar": 1.0
+  },
+  "qeq_charges": {
+    "O6": {
+      "CA_bulk": 0.0174,
+      "C_carbonyl": 0.1266,
+      "O_semiquinone": -0.2047
+    },
+    "N6": {
+      "CA_bulk": 0.0334,
+      "N_pyridinic": -0.1505
+    },
+    "ON": {
+      "CA_bulk": 0.0266,
+      "C_carbonyl": 0.1323,
+      "N_pyridinic": -0.1482,
+      "O_semiquinone": -0.2235
+    },
+    "inductive_O_scale": 1.0918
+  },
+  "results": {
+    "semiquinone_O": {
+      "label": "Pure Semiquinone-O (O6)",
+      "h2o_bind_kj": -59.32,
+      "unpinned_pct": 41.1,
+      "wet_CO2_gpu": 55000.4,
+      "wet_selectivity": 159.1,
+      "md_stats": {
+        "mean_pld_A": 2.691,
+        "p95_pld_A": 2.731,
+        "rms_tilt_deg": 13.7,
+        "kappa_BC": 0.958
+      }
+    },
+    "pyridinic_N": {
+      "label": "Pure Pyridinic-N (N6)",
+      "h2o_bind_kj": -42.85,
+      "unpinned_pct": 99.8,
+      "wet_CO2_gpu": 14001.6,
+      "wet_selectivity": 1125.0,
+      "md_stats": {
+        "mean_pld_A": 3.458,
+        "p95_pld_A": 3.472,
+        "rms_tilt_deg": 8.1,
+        "kappa_BC": 0.992
+      }
+    },
+    "codoped_ON": {
+      "label": "Co-Doped O\u2013N\u2013O\u2013N\u2013O\u2013N",
+      "h2o_bind_kj": -53.5,
+      "unpinned_pct": 88.2,
+      "wet_CO2_gpu": 67905.6,
+      "wet_selectivity": 1734.6,
+      "md_stats": {
+        "mean_pld_A": 3.069,
+        "p95_pld_A": 3.083,
+        "rms_tilt_deg": 8.8,
+        "kappa_BC": 0.967
+      }
+    }
+  }
+}
