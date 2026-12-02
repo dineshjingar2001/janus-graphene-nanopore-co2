@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" width="820" height="320" style="background:#ffffff;font-family:Arial, Helvetica, sans-serif;">
+<text x="30" y="32" font-size="15" font-weight="bold" fill="#111827">a</text>
+<text x="224.0" y="32" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">3-Chemistry Wet CO2 Flux (3.05 Å, 3% H2O)</text>
+<line x1="68" y1="263.0" x2="380" y2="263.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="61" y="267.0" font-size="11" text-anchor="end" fill="#374151">0</text>
+<line x1="68" y1="209.2" x2="380" y2="209.2" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="61" y="213.2" font-size="11" text-anchor="end" fill="#374151">15k</text>
+<line x1="68" y1="155.5" x2="380" y2="155.5" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="61" y="159.5" font-size="11" text-anchor="end" fill="#374151">30k</text>
+<line x1="68" y1="101.8" x2="380" y2="101.8" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="61" y="105.8" font-size="11" text-anchor="end" fill="#374151">45k</text>
+<line x1="68" y1="48.0" x2="380" y2="48.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="61" y="52.0" font-size="11" text-anchor="end" fill="#374151">60k</text>
+<line x1="75.8" y1="48" x2="75.8" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="75.8" y1="263" x2="75.8" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="75.8" y="280" font-size="11" text-anchor="middle" fill="#374151">27</text>
+<line x1="134.3" y1="48" x2="134.3" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="134.3" y1="263" x2="134.3" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="134.3" y="280" font-size="11" text-anchor="middle" fill="#374151">42</text>
+<line x1="192.8" y1="48" x2="192.8" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="192.8" y1="263" x2="192.8" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="192.8" y="280" font-size="11" text-anchor="middle" fill="#374151">57</text>
+<line x1="251.3" y1="48" x2="251.3" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="251.3" y1="263" x2="251.3" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="251.3" y="280" font-size="11" text-anchor="middle" fill="#374151">72</text>
+<line x1="309.8" y1="48" x2="309.8" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="309.8" y1="263" x2="309.8" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="309.8" y="280" font-size="11" text-anchor="middle" fill="#374151">87</text>
+<line x1="368.3" y1="48" x2="368.3" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="368.3" y1="263" x2="368.3" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="368.3" y="280" font-size="11" text-anchor="middle" fill="#374151">102</text>
+<rect x="68" y="48" width="312" height="215" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="224.0" y="299" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Temperature (°C)</text>
+<text x="28" y="155.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" transform="rotate(-90 28 155.5)">Wet CO2 Permeance (GPU)</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.3" points="75.4,176.6 133.9,115.7 192.4,82.7 250.9,70.4 309.4,67.8 367.9,69.0"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.3" points="75.4,241.8 133.9,238.4 192.4,235.0 250.9,231.5 309.4,228.0 367.9,224.4"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.9" points="75.4,157.3 133.9,134.5 192.4,115.8 250.9,99.0 309.4,83.1 367.9,67.7"/>
+<text x="78" y="66" font-size="10.5" font-weight="bold" fill="#059669">— ★ Co-Doped O+N</text>
+<text x="78" y="80" font-size="10.5" font-weight="bold" fill="#d97706">— Pure Semiquinone-O</text>
+<text x="78" y="94" font-size="10.5" font-weight="bold" fill="#2563eb">— Pure Pyridinic-N</text>
+<text x="430" y="32" font-size="15" font-weight="bold" fill="#111827">b</text>
+<text x="624.0" y="32" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Breaking the Trade-Off at 27 °C (Wet Feed)</text>
+<line x1="468" y1="263.0" x2="780" y2="263.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="267.0" font-size="11" text-anchor="end" fill="#374151">10¹</text>
+<line x1="468" y1="191.3" x2="780" y2="191.3" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="195.3" font-size="11" text-anchor="end" fill="#374151">10²</text>
+<line x1="468" y1="119.7" x2="780" y2="119.7" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="123.7" font-size="11" text-anchor="end" fill="#374151">10³</text>
+<line x1="468" y1="48.0" x2="780" y2="48.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="52.0" font-size="11" text-anchor="end" fill="#374151">10⁴</text>
+<line x1="468.0" y1="48" x2="468.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="468.0" y1="263" x2="468.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="468.0" y="280" font-size="11" text-anchor="middle" fill="#374151">10³</text>
+<line x1="546.0" y1="48" x2="546.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="546.0" y1="263" x2="546.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="546.0" y="280" font-size="11" text-anchor="middle" fill="#374151">3.2×10³</text>
+<line x1="624.0" y1="48" x2="624.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="624.0" y1="263" x2="624.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="624.0" y="280" font-size="11" text-anchor="middle" fill="#374151">10⁴</text>
+<line x1="702.0" y1="48" x2="702.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="702.0" y1="263" x2="702.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="702.0" y="280" font-size="11" text-anchor="middle" fill="#374151">3.2×10⁴</text>
+<line x1="780.0" y1="48" x2="780.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="780.0" y1="263" x2="780.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="780.0" y="280" font-size="11" text-anchor="middle" fill="#374151">10⁵</text>
+<rect x="468" y="48" width="312" height="215" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="624.0" y="299" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Wet CO2 Permeance at 27 °C (GPU)</text>
+<text x="428" y="155.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" transform="rotate(-90 428 155.5)">Wet CO2/N2 Selectivity</text>
+<line x1="468" y1="173" x2="780" y2="243" stroke="#9ca3af" stroke-dasharray="5,4" stroke-width="1.6"/>
+<text x="480" y="236" font-size="10" fill="#6b7280">Conventional Polymer Target Bound</text>
+<circle cx="683.6" cy="176.9" r="6.5" fill="#d97706" stroke="#111827" stroke-width="1.3"/>
+<text x="665.6" y="194.9" font-size="10.5" font-weight="bold" fill="#d97706">Pure C=O (24.1k, 159)</text>
+<circle cx="588.6" cy="116.0" r="6.5" fill="#2563eb" stroke="#111827" stroke-width="1.3"/>
+<text x="598.6" y="132.0" font-size="10.5" font-weight="bold" fill="#2563eb">Pure Pyridinic-N (5.9k, 1125)</text>
+<circle cx="697.3" cy="102.5" r="6.5" fill="#059669" stroke="#111827" stroke-width="1.3"/>
+<text x="622.3" y="90.5" font-size="10.5" font-weight="bold" fill="#059669">★ Co-Doped O+N (29.5k, 1735)</text>
+</svg>

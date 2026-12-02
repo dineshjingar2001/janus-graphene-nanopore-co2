@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" width="820" height="320" style="background:#ffffff;font-family:Arial, Helvetica, sans-serif;">
+<text x="26" y="32" font-size="15" font-weight="bold" fill="#111827">a</text>
+<text x="222.0" y="32" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Rigid vs. Dynamic Gate (PLD0 = 2.65 Å)</text>
+<line x1="64" y1="263.0" x2="380" y2="263.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="267.0" font-size="11" text-anchor="end" fill="#374151">-40</text>
+<line x1="64" y1="227.2" x2="380" y2="227.2" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="231.2" font-size="11" text-anchor="end" fill="#374151">-20</text>
+<line x1="64" y1="191.3" x2="380" y2="191.3" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="195.3" font-size="11" text-anchor="end" fill="#374151">0</text>
+<line x1="64" y1="155.5" x2="380" y2="155.5" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="159.5" font-size="11" text-anchor="end" fill="#374151">20</text>
+<line x1="64" y1="119.7" x2="380" y2="119.7" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="123.7" font-size="11" text-anchor="end" fill="#374151">40</text>
+<line x1="64" y1="83.8" x2="380" y2="83.8" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="87.8" font-size="11" text-anchor="end" fill="#374151">60</text>
+<line x1="64" y1="48.0" x2="380" y2="48.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="57" y="52.0" font-size="11" text-anchor="end" fill="#374151">80</text>
+<line x1="64.0" y1="48" x2="64.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="64.0" y1="263" x2="64.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="64.0" y="280" font-size="11" text-anchor="middle" fill="#374151">-5</text>
+<line x1="143.0" y1="48" x2="143.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="143.0" y1="263" x2="143.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="143.0" y="280" font-size="11" text-anchor="middle" fill="#374151">-2.5</text>
+<line x1="222.0" y1="48" x2="222.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="222.0" y1="263" x2="222.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="222.0" y="280" font-size="11" text-anchor="middle" fill="#374151">0</text>
+<line x1="301.0" y1="48" x2="301.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="301.0" y1="263" x2="301.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="301.0" y="280" font-size="11" text-anchor="middle" fill="#374151">+2.5</text>
+<line x1="380.0" y1="48" x2="380.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="380.0" y1="263" x2="380.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="380.0" y="280" font-size="11" text-anchor="middle" fill="#374151">+5</text>
+<rect x="64" y="48" width="316" height="215" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="222.0" y="299" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Axial Coordinate z (Å)</text>
+<text x="24" y="155.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" transform="rotate(-90 24 155.5)">Free Energy W(z) (kJ/mol)</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5,4" points="64.0,191.3 71.9,192.8 79.8,194.6 87.7,196.7 95.6,199.3 103.5,202.4 111.4,205.9 119.3,209.8 127.2,213.5 135.1,215.6 143.0,212.9 150.9,196.5 158.8,143.7 166.7,127.0 174.6,123.1 182.5,129.3 190.4,148.0 198.3,175.7 206.2,204.8 214.1,226.3 222.0,234.2 229.9,226.3 237.8,204.8 245.7,175.7 253.6,148.0 261.5,129.3 269.4,123.1 277.3,127.0 285.2,143.7 293.1,196.5 301.0,212.9 308.9,215.6 316.8,213.5 324.7,209.8 332.6,205.9 340.5,202.4 348.4,199.3 356.3,196.7 364.2,194.6 372.1,192.8 380.0,191.3"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.6" points="64.0,191.3 71.9,192.8 79.8,194.5 87.7,196.7 95.6,199.2 103.5,202.2 111.4,205.6 119.3,209.3 127.2,212.7 135.1,215.0 143.0,215.1 150.9,212.0 158.8,203.2 166.7,180.2 174.6,167.3 182.5,177.6 190.4,191.5 198.3,207.3 206.2,222.3 214.1,232.8 222.0,236.7 229.9,235.9 237.8,232.7 245.7,224.1 253.6,214.6 261.5,202.4 269.4,188.8 277.3,187.4 285.2,206.4 293.1,213.9 301.0,216.4 308.9,215.5 316.8,212.7 324.7,209.1 332.6,205.5 340.5,202.1 348.4,199.1 356.3,196.5 364.2,194.4 372.1,192.7 380.0,191.2"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.3" points="64.0,191.3 71.9,192.0 79.8,192.8 87.7,193.8 95.6,195.0 103.5,196.4 111.4,198.1 119.3,199.9 127.2,201.7 135.1,203.0 143.0,203.1 150.9,200.9 158.8,195.5 166.7,186.1 174.6,171.3 182.5,154.6 190.4,139.5 198.3,127.2 206.2,119.7 214.1,116.6 222.0,116.2 229.9,119.6 237.8,129.0 245.7,140.5 253.6,150.7 261.5,160.3 269.4,174.7 277.3,187.9 285.2,196.7 293.1,201.7 301.0,203.4 308.9,203.1 316.8,201.7 324.7,199.8 332.6,198.0 340.5,196.3 348.4,194.9 356.3,193.7 364.2,192.7 372.1,191.9 380.0,191.3"/>
+<text x="74" y="66" font-size="10.5" font-weight="bold" fill="#2563eb">— Dyn CO2 (13.4 kJ)   -- Rigid CO2 (38.1 kJ)</text>
+<text x="74" y="81" font-size="10.5" font-weight="bold" fill="#dc2626">— Dyn N2 (41.9 kJ/mol)</text>
+<text x="430" y="32" font-size="15" font-weight="bold" fill="#111827">b</text>
+<text x="626.0" y="32" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">CO2 Barrier Decomposition (PLD0 = 2.80 Å)</text>
+<line x1="468" y1="263.0" x2="784" y2="263.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="267.0" font-size="11" text-anchor="end" fill="#374151">-40</text>
+<line x1="468" y1="209.2" x2="784" y2="209.2" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="213.2" font-size="11" text-anchor="end" fill="#374151">-20</text>
+<line x1="468" y1="155.5" x2="784" y2="155.5" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="159.5" font-size="11" text-anchor="end" fill="#374151">0</text>
+<line x1="468" y1="101.8" x2="784" y2="101.8" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="105.8" font-size="11" text-anchor="end" fill="#374151">20</text>
+<line x1="468" y1="48.0" x2="784" y2="48.0" stroke="#e5e7eb" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="461" y="52.0" font-size="11" text-anchor="end" fill="#374151">40</text>
+<line x1="468.0" y1="48" x2="468.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="468.0" y1="263" x2="468.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="468.0" y="280" font-size="11" text-anchor="middle" fill="#374151">-5</text>
+<line x1="547.0" y1="48" x2="547.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="547.0" y1="263" x2="547.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="547.0" y="280" font-size="11" text-anchor="middle" fill="#374151">-2.5</text>
+<line x1="626.0" y1="48" x2="626.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="626.0" y1="263" x2="626.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="626.0" y="280" font-size="11" text-anchor="middle" fill="#374151">0</text>
+<line x1="705.0" y1="48" x2="705.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="705.0" y1="263" x2="705.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="705.0" y="280" font-size="11" text-anchor="middle" fill="#374151">+2.5</text>
+<line x1="784.0" y1="48" x2="784.0" y2="263" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="784.0" y1="263" x2="784.0" y2="267" stroke="#374151" stroke-width="1.2"/>
+<text x="784.0" y="280" font-size="11" text-anchor="middle" fill="#374151">+5</text>
+<rect x="468" y="48" width="316" height="215" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="626.0" y="299" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Axial Coordinate z (Å)</text>
+<text x="428" y="155.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" transform="rotate(-90 428 155.5)">CO2 Free Energy W(z) (kJ/mol)</text>
+<polyline fill="none" stroke="#6b7280" stroke-width="2.0" stroke-dasharray="4,3" points="468.0,155.5 475.9,156.8 483.8,158.5 491.7,160.5 499.6,162.9 507.5,165.9 515.4,169.1 523.3,172.1 531.2,174.1 539.1,173.6 547.0,168.7 554.9,151.0 562.8,121.4 570.7,102.8 578.6,85.8 586.5,75.7 594.4,75.6 602.3,84.5 610.2,97.3 618.1,107.8 626.0,111.8 633.9,107.8 641.8,97.3 649.7,84.5 657.6,75.6 665.5,75.7 673.4,85.8 681.3,102.8 689.2,121.4 697.1,151.0 705.0,168.7 712.9,173.6 720.8,174.1 728.7,172.1 736.6,169.1 744.5,165.9 752.4,162.9 760.3,160.5 768.2,158.5 776.1,156.8 784.0,155.5"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2" points="468.0,155.5 475.9,157.5 483.8,160.0 491.7,163.1 499.6,166.7 507.5,171.0 515.4,175.9 523.3,181.2 531.2,186.3 539.1,189.5 547.0,186.8 554.9,167.8 562.8,108.5 570.7,96.9 578.6,100.5 586.5,114.9 594.4,141.6 602.3,176.5 610.2,211.3 618.1,236.6 626.0,245.8 633.9,236.6 641.8,211.3 649.7,176.5 657.6,141.6 665.5,114.9 673.4,100.5 681.3,96.9 689.2,108.5 697.1,167.8 705.0,186.8 712.9,189.5 720.8,186.3 728.7,181.2 736.6,175.9 744.5,171.0 752.4,166.7 760.3,163.1 768.2,160.0 776.1,157.5 784.0,155.5"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.7" points="468.0,155.5 475.9,157.5 483.8,160.0 491.7,163.0 499.6,166.5 507.5,170.7 515.4,175.4 523.3,180.3 531.2,185.0 539.1,188.4 547.0,189.7 554.9,188.0 562.8,182.3 570.7,166.4 578.6,153.8 586.5,171.5 594.4,193.6 602.3,215.7 610.2,232.0 618.1,240.0 626.0,241.8 633.9,239.9 641.8,238.6 649.7,228.2 657.6,207.7 665.5,183.3 673.4,161.8 681.3,161.5 689.2,178.3 697.1,188.0 705.0,190.6 712.9,188.7 720.8,184.7 728.7,179.8 736.6,174.8 744.5,170.1 752.4,166.0 760.3,162.5 768.2,159.6 776.1,157.2 784.0,155.2"/>
+<text x="478" y="66" font-size="10.5" font-weight="bold" fill="#6b7280">-- 1. Steric Only (+29.7 kJ)</text>
+<text x="478" y="80" font-size="10.5" font-weight="bold" fill="#d97706">— 2. + Quadrupole (+21.8 / -33.6 kJ)</text>
+<text x="478" y="94" font-size="10.5" font-weight="bold" fill="#059669">— 3. + Dynamic C=O (+0.63 kJ)</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" style="background:#ffffff;font-family:Arial, Helvetica, sans-serif;">
+<text x="410" y="24" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Figure 1 | Atomic Rim Architectures and Water-Chelation Geometries of Single-Layer Graphene Nanopores</text>
+<text x="30" y="52" font-size="14" font-weight="bold" fill="#111827">a</text>
+<text x="145" y="52" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#d97706">Pure Semiquinone-O (O6)</text>
+<polygon points="235.0,158.0 222.9,203.0 190.0,235.9 145.0,248.0 100.0,235.9 67.1,203.0 55.0,158.0 67.1,113.0 100.0,80.1 145.0,68.0 190.0,80.1 222.9,113.0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="145" cy="158" r="72" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="145" cy="158" r="31" fill="#eff6ff" fill-opacity="0.45" stroke="#9ca3af" stroke-dasharray="4,3" stroke-width="1.2"/>
+<line x1="217.0" y1="158.0" x2="190.0" y2="158.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="190.0" cy="158.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="190.0" y="161.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="217.0" cy="158.0" r="5" fill="#4b5563"/>
+<line x1="181.0" y1="220.4" x2="167.5" y2="197.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="167.5" cy="197.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="167.5" y="200.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="181.0" cy="220.4" r="5" fill="#4b5563"/>
+<line x1="109.0" y1="220.4" x2="122.5" y2="197.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="122.5" cy="197.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="122.5" y="200.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="109.0" cy="220.4" r="5" fill="#4b5563"/>
+<line x1="73.0" y1="158.0" x2="100.0" y2="158.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="100.0" cy="158.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="100.0" y="161.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="73.0" cy="158.0" r="5" fill="#4b5563"/>
+<line x1="109.0" y1="95.6" x2="122.5" y2="119.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="122.5" cy="119.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="122.5" y="122.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="109.0" cy="95.6" r="5" fill="#4b5563"/>
+<line x1="181.0" y1="95.6" x2="167.5" y2="119.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="167.5" cy="119.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="167.5" y="122.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="181.0" cy="95.6" r="5" fill="#4b5563"/>
+<line x1="183.0" y1="180.0" x2="190.0" y2="158.0" stroke="#0891b2" stroke-dasharray="3,2" stroke-width="2"/>
+<line x1="183.0" y1="180.0" x2="167.5" y2="197.0" stroke="#0891b2" stroke-dasharray="3,2" stroke-width="2"/>
+<circle cx="183.0" cy="180.0" r="8.5" fill="#06b6d4" stroke="#155e75" stroke-width="1.2"/>
+<text x="183.0" y="183.5" font-size="9" font-weight="bold" text-anchor="middle" fill="#ffffff">W</text>
+<text x="145" y="274" font-size="11" font-weight="bold" text-anchor="middle" fill="#374151">Strong H2O clamp (-59.3 kJ/mol)</text>
+<text x="295" y="52" font-size="14" font-weight="bold" fill="#111827">b</text>
+<text x="410" y="52" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#2563eb">Pure Pyridinic-N (N6)</text>
+<polygon points="500.0,158.0 487.9,203.0 455.0,235.9 410.0,248.0 365.0,235.9 332.1,203.0 320.0,158.0 332.1,113.0 365.0,80.1 410.0,68.0 455.0,80.1 487.9,113.0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="410" cy="158" r="72" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="410" cy="158" r="31" fill="#eff6ff" fill-opacity="0.45" stroke="#9ca3af" stroke-dasharray="4,3" stroke-width="1.2"/>
+<circle cx="477.0" cy="158.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="477.0" y="161.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<circle cx="443.5" cy="216.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="443.5" y="219.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<circle cx="376.5" cy="216.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="376.5" y="219.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<circle cx="343.0" cy="158.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="343.0" y="161.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<circle cx="376.5" cy="100.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="376.5" y="103.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<circle cx="443.5" cy="100.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="443.5" y="103.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<text x="410" y="274" font-size="11" font-weight="bold" text-anchor="middle" fill="#374151">Flush ring, H2O immune (-42.9 kJ/mol)</text>
+<text x="560" y="52" font-size="14" font-weight="bold" fill="#111827">c</text>
+<text x="675" y="52" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#059669">Co-Doped Janus (O–N–O–N–O–N)</text>
+<polygon points="765.0,158.0 752.9,203.0 720.0,235.9 675.0,248.0 630.0,235.9 597.1,203.0 585.0,158.0 597.1,113.0 630.0,80.1 675.0,68.0 720.0,80.1 752.9,113.0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="675" cy="158" r="72" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="675" cy="158" r="31" fill="#eff6ff" fill-opacity="0.45" stroke="#9ca3af" stroke-dasharray="4,3" stroke-width="1.2"/>
+<line x1="747.0" y1="158.0" x2="720.0" y2="158.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="720.0" cy="158.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="720.0" y="161.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="747.0" cy="158.0" r="5" fill="#4b5563"/>
+<circle cx="708.5" cy="216.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="708.5" y="219.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<line x1="639.0" y1="220.4" x2="652.5" y2="197.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="652.5" cy="197.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="652.5" y="200.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="639.0" cy="220.4" r="5" fill="#4b5563"/>
+<circle cx="608.0" cy="158.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="608.0" y="161.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<line x1="639.0" y1="95.6" x2="652.5" y2="119.0" stroke="#d97706" stroke-width="3.2"/>
+<circle cx="652.5" cy="119.0" r="9.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+<text x="652.5" y="122.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">O</text>
+<circle cx="639.0" cy="95.6" r="5" fill="#4b5563"/>
+<circle cx="708.5" cy="100.0" r="9.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="708.5" y="103.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">N</text>
+<text x="675" y="274" font-size="11" font-weight="bold" text-anchor="middle" fill="#374151">Broken clamp + dynamic hinges (-53.5 kJ/mol)</text>
+</svg>
