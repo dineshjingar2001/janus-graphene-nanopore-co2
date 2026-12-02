@@ -9,6 +9,8 @@ authors:
     affiliation: "Department of Chemical Engineering, Indian Institute of Science (IISc), Bengaluru 560012, India"
     orcid: "https://orcid.org/0000-0003-0820-9100"
 version: "1.0.0"
+doi: "10.5281/zenodo.24761158"
+repository-code: "https://github.com/dineshjingar2001/janus-graphene-nanopore-co2"
 date-released: "2026-12-03"
 license: "MIT"
 keywords:

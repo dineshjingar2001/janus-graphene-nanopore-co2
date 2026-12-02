@@ -297,7 +297,7 @@ def build_pdf():
         font="/F3", size=9.4, leading=12.5, rgb=(0.25, 0.30, 0.38), space_after=1.5
     )
     c.paragraph(
-        "*Corresponding author: kdinesh@iisc.ac.in  |  ORCID: 0000-0003-0820-9100 (https://orcid.org/0000-0003-0820-9100)",
+        "*Corresponding author: kdinesh@iisc.ac.in  |  ORCID: 0000-0003-0820-9100  |  DOI: 10.5281/zenodo.24761158",
         font="/F4", size=8.4, leading=11.2, rgb=(0.02, 0.45, 0.34), space_after=7
     )
 
@@ -569,9 +569,10 @@ def build_pdf():
         "equalization (QEq). Nonbonded potentials combined OPLS-AA rim parameters with rigid 3-site TraPPE CO2/N2 and "
         "SPC/E H2O models. One-dimensional PMFs W(z) were integrated over molecular orientations (alpha, phi), thermal "
         "rim tilts {theta_k}, and radial H2O recoil poses alongside 2,500-step 3D Langevin trajectories and Transition-"
-        "State Theory permeance evaluation at rho_pore = 1.5e16 m^-2. Note: Quantum ESPRESSO PBE-D3 and 49-window "
-        "LAMMPS Umbrella-Sampling input decks are included in the repository for cluster-scale trajectory validation; "
-        "simulation scripting and manuscript drafting were assisted by Google Antigravity AI and verified by the author."
+        "State Theory permeance evaluation at rho_pore = 1.5e16 m^-2. Code & Data Availability: Open-source simulation "
+        "scripts, atomic supercells, and Quantum ESPRESSO / LAMMPS validation decks are archived at "
+        "https://github.com/dineshjingar2001/janus-graphene-nanopore-co2 (DOI: 10.5281/zenodo.24761158). Simulation "
+        "scripting and manuscript drafting were assisted by Google Antigravity AI and verified by the author."
     )
 
     # References

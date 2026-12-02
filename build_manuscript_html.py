@@ -202,7 +202,7 @@ def main():
 <div class="authors">
   <strong>Dinesh Kumar</strong><sup>1,*</sup><br/>
   <span><sup>1</sup>Department of Chemical Engineering, Indian Institute of Science (IISc), Bengaluru 560012, India</span><br/>
-  <span style="font-size:9.2pt;color:#047857;"><sup>*</sup>Corresponding author: <a href="mailto:kdinesh@iisc.ac.in" style="color:#047857;text-decoration:none;">kdinesh@iisc.ac.in</a> &middot; ORCID: <a href="https://orcid.org/0000-0003-0820-9100" style="color:#047857;text-decoration:none;">0000-0003-0820-9100</a></span>
+  <span style="font-size:9.2pt;color:#047857;"><sup>*</sup>Corresponding author: <a href="mailto:kdinesh@iisc.ac.in" style="color:#047857;text-decoration:none;">kdinesh@iisc.ac.in</a> &middot; ORCID: <a href="https://orcid.org/0000-0003-0820-9100" style="color:#047857;text-decoration:none;">0000-0003-0820-9100</a> &middot; DOI: <a href="https://doi.org/10.5281/zenodo.24761158" style="color:#047857;text-decoration:none;">10.5281/zenodo.24761158</a></span>
 </div>
 
 <div class="abstract-box">

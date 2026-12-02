@@ -1,5 +1,6 @@
 # Breaking the Moisture–Permeance Trade-Off in Nanoporous Graphene via Alternating Oxygen–Nitrogen Janus Rim Gating
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24761158.svg)](https://doi.org/10.5281/zenodo.24761158)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--0820--9100-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-0820-9100)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B%20(Zero%20Deps)-3776AB?logo=python&logoColor=white)](#quick-start-reproduce-everything-in-15-seconds)
 [![License: MIT](https://img.shields.io/badge/License-MIT-059669.svg)](LICENSE)
@@ -107,7 +108,9 @@ For cluster-scale *ab initio* DFT relaxation and multi-nanosecond explicit-water
   year         = {2026},
   institution  = {Department of Chemical Engineering, Indian Institute of Science (IISc), Bengaluru},
   note         = {ORCID: 0000-0003-0820-9100},
-  howpublished = {\url{https://github.com/}}
+  doi          = {10.5281/zenodo.24761158},
+  url          = {https://doi.org/10.5281/zenodo.24761158},
+  howpublished = {\url{https://github.com/dineshjingar2001/janus-graphene-nanopore-co2}}
 }
 ```
 
