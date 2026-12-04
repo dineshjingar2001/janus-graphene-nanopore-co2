@@ -297,8 +297,8 @@ def build_pdf():
         font="/F3", size=9.4, leading=12.5, rgb=(0.25, 0.30, 0.38), space_after=1.5
     )
     c.paragraph(
-        "*Corresponding author: kdinesh@iisc.ac.in  |  ORCID: 0000-0003-0820-9100  |  DOI: 10.5281/zenodo.24761158",
-        font="/F4", size=8.4, leading=11.2, rgb=(0.02, 0.45, 0.34), space_after=7
+        "*kdinesh@iisc.ac.in | ORCID: 0000-0003-0820-9100 | ChemRxiv DOI: 10.26434/chemrxiv.15013297/v1 | Code DOI: 10.5281/zenodo.24761158",
+        font="/F4", size=8.1, leading=11.0, rgb=(0.02, 0.45, 0.34), space_after=7
     )
 
     # Abstract shaded box
