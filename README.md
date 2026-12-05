@@ -1,4 +1,8 @@
-# Breaking the Moisture–Permeance Trade-Off in Nanoporous Graphene via Alternating Oxygen–Nitrogen Janus Rim Gating
+> [!CAUTION]
+> **[WITHDRAWN / RETRACTED BY AUTHOR]**
+> *The author withdraws the associated ChemRxiv preprint (`https://doi.org/10.26434/chemrxiv.15013297/v1`). Subsequent density functional theory (DFT) calculations showed that the classical force field used here mispredicts the relative water binding of the rim chemistries, which invalidates the central conclusion. This repository is retained solely for archival transparency.*
+
+# [WITHDRAWN] Breaking the Moisture–Permeance Trade-Off in Nanoporous Graphene via Alternating Oxygen–Nitrogen Janus Rim Gating
 
 [![ChemRxiv Preprint](https://img.shields.io/badge/ChemRxiv-10.26434%2Fchemrxiv.15013297%2Fv1-0284C7)](https://doi.org/10.26434/chemrxiv.15013297/v1)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24761158.svg)](https://doi.org/10.5281/zenodo.24761158)
